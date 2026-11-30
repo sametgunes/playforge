@@ -24,9 +24,10 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# local env files
+# local env files — ignore every .env variant EXCEPT the placeholder example
 .env
-.env*.local
+.env.*
+!.env.example
 
 # vercel
 .vercel
