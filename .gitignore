@@ -41,3 +41,6 @@ corporate-ca.pem
 
 # local deploy helper (machine-specific)
 deploy.ps1
+
+# any local secret-holding files (defensive)
+*.secret
