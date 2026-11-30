@@ -1,0 +1,24 @@
+import type { ToolLoader } from "./types";
+
+/**
+ * ────────────────────────────────────────────────────────────────────────
+ *  TOOL LOADERS (client-safe)
+ *
+ *  Maps each tool slug to a dynamic import of its React component. This is
+ *  kept separate from registry.ts because loader *functions* cannot be passed
+ *  from Server Components to Client Components — the ToolPlayer (a client
+ *  component) imports this map directly and looks the loader up by slug.
+ *
+ *  The daily generator appends new loaders at the insertion anchor below.
+ * ────────────────────────────────────────────────────────────────────────
+ */
+export const loaders: Record<string, ToolLoader> = {
+  "reaction-cps-test": () => import("./reaction-cps/Component"),
+  "neon-memory-matrix": () => import("./memory-matrix/Component"),
+  "image-compressor-webp": () => import("./image-compressor/Component"),
+  // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
+};
+
+export function getLoader(slug: string): ToolLoader | undefined {
+  return loaders[slug];
+}

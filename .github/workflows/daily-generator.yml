@@ -1,0 +1,54 @@
+name: Daily Tool Generator
+
+# Runs every day at 06:00 UTC, and can be triggered manually from the Actions tab.
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch: {}
+
+# Allow the workflow to push the new commit back to the repo.
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-generator
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          # Use the default token so pushes are authenticated.
+          persist-credentials: true
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate today's tool (build-verified, self-healing)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # Optional overrides — set as repo variables if you want to change models:
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_FALLBACK_MODEL: ${{ vars.GEMINI_FALLBACK_MODEL }}
+          GIT_AUTHOR_NAME: "App Factory Bot"
+          GIT_AUTHOR_EMAIL: "github-actions[bot]@users.noreply.github.com"
+        run: npm run generate
+
+      # The script commits & pushes itself on success. This is a safety net in
+      # case pushing from the script is blocked — it pushes any remaining commit.
+      - name: Push (safety net)
+        if: success()
+        run: |
+          git push || echo "Nothing to push (already pushed by the script)."

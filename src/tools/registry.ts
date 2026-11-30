@@ -1,0 +1,173 @@
+import type { ToolMeta } from "./types";
+
+/**
+ * ────────────────────────────────────────────────────────────────────────
+ *  TOOL REGISTRY (metadata only — fully serializable)
+ *
+ *  Every game/tool on the site is one entry in this array. These objects are
+ *  passed from Server Components to Client Components, so they contain NO
+ *  functions. The lazy component loader for each tool lives in loaders.ts,
+ *  keyed by the same slug.
+ *
+ *  The autonomous daily generator (scripts/generate-daily-tool.mjs) appends
+ *  new entries just above the insertion anchor near the bottom of the array.
+ *  Do not remove that anchor comment — the generator searches for it.
+ * ────────────────────────────────────────────────────────────────────────
+ */
+export const tools: ToolMeta[] = [
+  {
+    slug: "reaction-cps-test",
+    title: "Reaction Time & CPS Test",
+    description:
+      "Measure your reflexes in milliseconds, then see how many clicks per second you can smash out.",
+    category: "Reflex",
+    tags: ["reaction time", "cps test", "click speed", "reflex"],
+    emoji: "⚡",
+    createdAt: "2026-11-30",
+    featured: true,
+    article: `## How to play
+Reaction & CPS Test is really two quick challenges in one. In **Reaction** mode, wait for the screen to turn green, then click as fast as humanly possible. The game shows your response time in milliseconds — anything under 250ms is genuinely fast. If you click while the screen is still red, you jumped the gun and have to try again.
+
+Switch to **Click Speed (CPS)** mode to find out how many times you can click in five seconds. Your clicks-per-second score appears the moment the timer ends. Gamers use this to benchmark their mouse-clicking stamina for titles like Minecraft PvP.
+
+## Why reaction time matters
+Human reaction time is the gap between a stimulus appearing and your body responding to it. The average person sits somewhere between 200 and 280 milliseconds for a simple visual cue. Esports pros, fighter pilots and sprinters all train to shave that number down. Testing yourself repeatedly is a fun way to see your own baseline — and to watch it improve as you warm up.
+
+## Tips to get a better score
+- Rest your finger lightly on the mouse button so you don't waste travel time.
+- Don't anticipate: if you guess when green is coming you'll misfire on red.
+- Take the test a few times; your first attempt is almost never your best.
+- For CPS, try the "jitter" technique — tensing your forearm to vibrate your finger rapidly.
+
+Your personal bests are saved on your device, and you can share your scores with one tap to challenge your friends.`,
+    faqs: [
+      {
+        q: "What is a good reaction time?",
+        a: "For a simple visual click test, anything between 200 and 250 milliseconds is considered fast. The global average is roughly 250–280ms. Under 180ms is exceptional and usually only seen in trained esports players.",
+      },
+      {
+        q: "What is CPS (clicks per second)?",
+        a: "CPS measures how many times you can click a mouse button in one second. A casual clicker manages around 6–8 CPS, while players using techniques like jitter or butterfly clicking can exceed 12 CPS.",
+      },
+      {
+        q: "Is this reaction test accurate?",
+        a: "The timer uses your browser's high-resolution performance clock, so it is accurate to within a few milliseconds. Your actual result also depends on your display's refresh rate and input lag.",
+      },
+      {
+        q: "Are my scores saved?",
+        a: "Yes. Your best reaction time and best CPS are stored locally in your browser, so they persist between visits. Nothing is uploaded to a server.",
+      },
+    ],
+  },
+  {
+    slug: "neon-memory-matrix",
+    title: "Neon Memory Matrix",
+    description:
+      "Watch the glowing pattern, then repeat it back. Each round adds one more step — how far can you go?",
+    category: "Brain",
+    tags: ["memory game", "brain training", "sequence", "concentration"],
+    emoji: "🧠",
+    createdAt: "2026-11-30",
+    featured: true,
+    article: `## How to play
+Neon Memory Matrix is a modern take on the classic "repeat the sequence" memory game. Press **Start** and watch carefully as tiles light up one after another, each with its own musical tone. When the pattern finishes, tap the tiles back in the exact same order.
+
+Clear a round and the game adds one more tile to the sequence, getting faster and harder as you climb. One wrong tap ends the run. Your highest level is saved automatically so you always have a target to beat.
+
+## Train your working memory
+This style of game exercises your **working memory** — the mental scratchpad you use to hold information for a few seconds while you act on it. The audio cues aren't just for fun: pairing a sound with each tile gives your brain a second channel to encode the pattern, a technique memory athletes call "multi-sensory encoding."
+
+## Tips for a higher score
+- Say the positions out loud or in your head ("top-left, centre, bottom-right…").
+- Lean on the tones — many people find the melody easier to remember than the positions.
+- Chunk the sequence into groups of three or four instead of memorising every tile individually.
+- Stay relaxed. Stress narrows working-memory capacity, so a calm, steady pace beats panic-tapping.
+
+Turn the sound on for the full experience — the Web Audio engine generates every note in real time, right in your browser.`,
+    faqs: [
+      {
+        q: "How does Neon Memory Matrix work?",
+        a: "The game shows you a growing sequence of glowing, musical tiles. After each pattern plays, you repeat it by tapping the tiles in order. Every correct round adds one more tile; a single mistake ends the game.",
+      },
+      {
+        q: "Does it really improve memory?",
+        a: "Sequence-repetition games give your working memory a short, focused workout and are a fun way to practise concentration. Like any brain game, consistency matters more than any single session.",
+      },
+      {
+        q: "Why does it make sounds?",
+        a: "Each tile plays a distinct tone generated live with the Web Audio API. The sounds add a second memory cue and make the game more immersive. You can mute them any time with the sound button.",
+      },
+      {
+        q: "What is the highest level possible?",
+        a: "There is no cap — the sequence keeps growing until you make a mistake. Most people plateau somewhere between levels 8 and 15, so breaking 20 is a serious achievement.",
+      },
+    ],
+  },
+  {
+    slug: "image-compressor-webp",
+    title: "Image Compressor & WebP Converter",
+    description:
+      "Shrink JPG, PNG and more — or convert to modern WebP — instantly and privately, right in your browser.",
+    category: "Tool",
+    tags: ["image compressor", "webp converter", "compress image", "resize"],
+    emoji: "🗜️",
+    createdAt: "2026-11-30",
+    featured: true,
+    article: `## How to use it
+Drag one or more images onto the drop zone (or click to browse). Pick your **output format** — WebP gives the smallest files, JPEG is universally supported, and PNG keeps things lossless. Slide the **quality** control to balance size against sharpness, and optionally cap the **max width** to downscale huge photos. The tool processes every image at once and gives you a Download button for each, plus a running total of how much space you saved.
+
+Because all the work happens with the HTML Canvas API **inside your browser**, your pictures are never uploaded anywhere. That makes this safe for screenshots, personal photos, client work and anything else you'd rather not send to a random server.
+
+## Why convert to WebP?
+WebP is a modern image format developed by Google that typically produces files 25–35% smaller than JPEG at the same visual quality, and far smaller than PNG for photos. Smaller images mean faster-loading web pages, better Core Web Vitals scores and lower bandwidth bills — which is why WebP is now supported by every major browser.
+
+## Tips
+- For photographs, **WebP at 75–85% quality** is the sweet spot — big savings, no visible loss.
+- For logos, icons and screenshots with sharp edges or transparency, keep **PNG** or use WebP at high quality.
+- Set a sensible **max width** (1600–1920px) before publishing to the web; most screens never need more.
+- Processing happens on your device, so very large batches depend on your computer's speed and memory.
+
+No watermarks, no sign-up, no file-size limits beyond what your browser can handle.`,
+    faqs: [
+      {
+        q: "Are my images uploaded to a server?",
+        a: "No. All compression and conversion happens entirely in your browser using the Canvas API. Your images never leave your device, which makes this tool completely private.",
+      },
+      {
+        q: "What is WebP and should I use it?",
+        a: "WebP is a modern image format from Google that is typically 25–35% smaller than JPEG at equivalent quality. It's supported by all current browsers and is an excellent choice for images on websites.",
+      },
+      {
+        q: "Will compressing reduce image quality?",
+        a: "Lossy formats (WebP and JPEG) trade a little quality for much smaller files. At 75–85% quality the difference is usually invisible. Choose PNG if you need perfectly lossless output.",
+      },
+      {
+        q: "Is there a file size or batch limit?",
+        a: "There's no artificial limit. You can compress many images at once; the only real constraint is your device's available memory and processing speed.",
+      },
+    ],
+  },
+  // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
+];
+
+/* ------------------------------------------------------------------ */
+/*  Derived helpers used across the app                                */
+/* ------------------------------------------------------------------ */
+
+/** All tools, newest first (ties keep registry order). */
+export function getAllTools(): ToolMeta[] {
+  return [...tools].sort((a, b) => {
+    if (a.createdAt === b.createdAt) return 0;
+    return a.createdAt < b.createdAt ? 1 : -1;
+  });
+}
+
+export function getToolBySlug(slug: string): ToolMeta | undefined {
+  return tools.find((t) => t.slug === slug);
+}
+
+export function getCategories(): string[] {
+  const set = new Set<string>();
+  tools.forEach((t) => set.add(t.category));
+  return ["All", ...Array.from(set).sort()];
+}
