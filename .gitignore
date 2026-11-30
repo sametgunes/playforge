@@ -38,3 +38,6 @@ next-env.d.ts
 
 # local machine-specific corporate CA bundle (do not commit)
 corporate-ca.pem
+
+# local deploy helper (machine-specific)
+deploy.ps1
