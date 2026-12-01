@@ -4,6 +4,7 @@ import { site } from "@/lib/site";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import { AdPopunder } from "@/components/AdSlot";
+import PwaManager from "@/components/PwaManager";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -13,6 +14,21 @@ export const metadata: Metadata = {
   },
   description: site.description,
   applicationName: site.name,
+  // PWA / installable-app metadata (manifest link is auto-added from manifest.ts).
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "black-translucent",
+    title: site.name,
+  },
+  formatDetection: { telephone: false },
+  icons: {
+    icon: [
+      { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
+  },
   keywords: [
     "free online games",
     "mini games",
@@ -43,6 +59,8 @@ export const viewport: Viewport = {
   themeColor: site.themeColor,
   width: "device-width",
   initialScale: 1,
+  maximumScale: 5,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({
@@ -76,6 +94,7 @@ export default function RootLayout({
         <main className="container-page py-6">{children}</main>
         <SiteFooter />
         <AdPopunder />
+        <PwaManager />
       </body>
     </html>
   );
