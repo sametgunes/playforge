@@ -44,12 +44,16 @@ export const metadata: Metadata = {
     siteName: site.name,
     title: `${site.name} — ${site.tagline}`,
     description: site.description,
+    images: [
+      { url: `${site.url}/api/og`, width: 1200, height: 630, alt: site.name },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: `${site.name} — ${site.tagline}`,
     description: site.description,
     creator: site.twitter,
+    images: [`${site.url}/api/og`],
   },
   robots: { index: true, follow: true },
   alternates: { canonical: site.url },

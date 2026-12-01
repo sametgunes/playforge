@@ -20,6 +20,7 @@ export function generateMetadata({ params }: Params): Metadata {
   if (!tool) return { title: "Not found" };
   const url = `${site.url}/play/${tool.slug}`;
   const title = `${tool.title} — Play Free Online`;
+  const ogImage = `${site.url}/api/og?slug=${encodeURIComponent(tool.slug)}`;
   return {
     title,
     description: tool.description,
@@ -31,11 +32,15 @@ export function generateMetadata({ params }: Params): Metadata {
       title,
       description: tool.description,
       siteName: site.name,
+      images: [
+        { url: ogImage, width: 1200, height: 630, alt: tool.title },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description: tool.description,
+      images: [ogImage],
     },
   };
 }

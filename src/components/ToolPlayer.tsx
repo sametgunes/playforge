@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import type { ToolMeta } from "@/tools/types";
 import { getLoader } from "@/tools/loaders";
 import AdSlot from "./AdSlot";
+import ShareButton from "./ShareButton";
 
 /**
  * Loads a tool's playable component lazily (client-side only) and wraps it in a
@@ -59,13 +60,19 @@ export default function ToolPlayer({ tool }: { tool: ToolMeta }) {
             <p className="text-sm text-slate-400">{tool.description}</p>
           </div>
         </div>
-        <button
-          type="button"
-          onClick={enterFullscreen}
-          className="hidden flex-none rounded-full border border-white/10 bg-bg-soft px-4 py-2 text-sm font-semibold text-slate-200 transition hover:bg-bg-hover sm:block"
-        >
-          ⛶ Fullscreen
-        </button>
+        <div className="flex flex-none items-center gap-2">
+          <ShareButton
+            title={tool.title}
+            text={`${tool.title} — ${tool.description} Can you beat my score? 🎮`}
+          />
+          <button
+            type="button"
+            onClick={enterFullscreen}
+            className="hidden rounded-full border border-white/10 bg-bg-soft px-4 py-2 text-sm font-semibold text-slate-200 transition hover:bg-bg-hover sm:block"
+          >
+            ⛶ Fullscreen
+          </button>
+        </div>
       </div>
 
       {/* The stage */}
