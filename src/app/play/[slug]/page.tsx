@@ -25,13 +25,18 @@ export function generateMetadata({ params }: Params): Metadata {
     title,
     description: tool.description,
     keywords: tool.tags,
-    alternates: { canonical: url },
+    alternates: {
+      canonical: url,
+      languages: { "x-default": url },
+    },
     openGraph: {
       type: "article",
       url,
       title,
       description: tool.description,
       siteName: site.name,
+      locale: site.locale,
+      alternateLocale: ["es_ES", "pt_BR", "de_DE", "fr_FR"],
       images: [
         { url: ogImage, width: 1200, height: 630, alt: tool.title },
       ],

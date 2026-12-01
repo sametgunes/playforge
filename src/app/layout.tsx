@@ -40,6 +40,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: site.locale,
+    // Signals the major audiences this English site targets (content itself is English).
+    alternateLocale: ["es_ES", "pt_BR", "de_DE", "fr_FR"],
     url: site.url,
     siteName: site.name,
     title: `${site.name} — ${site.tagline}`,
@@ -56,7 +58,12 @@ export const metadata: Metadata = {
     images: [`${site.url}/api/og`],
   },
   robots: { index: true, follow: true },
-  alternates: { canonical: site.url },
+  alternates: {
+    canonical: site.url,
+    // English content served to every region/language → x-default is the correct
+    // hreflang signal for a single-language global site.
+    languages: { "x-default": site.url },
+  },
 };
 
 export const viewport: Viewport = {
