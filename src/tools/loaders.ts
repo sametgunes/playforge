@@ -16,6 +16,7 @@ export const loaders: Record<string, ToolLoader> = {
   "reaction-cps-test": () => import("./reaction-cps/Component"),
   "neon-memory-matrix": () => import("./memory-matrix/Component"),
   "image-compressor-webp": () => import("./image-compressor/Component"),
+    "cell-cluster-lab": () => import("./cell-cluster-lab/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 

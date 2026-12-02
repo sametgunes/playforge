@@ -147,6 +147,37 @@ No watermarks, no sign-up, no file-size limits beyond what your browser can hand
       },
     ],
   },
+    {
+    slug: "cell-cluster-lab",
+    title: "Cell Cluster Lab",
+    description: "Arrange responsive cellular nodes in platonic space to maintain optimal stability and trigger emergent behaviors!",
+    category: "Puzzle",
+    tags: ["strategy","cellular","grid-puzzle","physics"],
+    emoji: "🧬",
+    createdAt: "2026-12-02",
+    article: `## Welcome to Cell Cluster Lab
+
+Dive into the microscopic realm of responsive biology and emergent design! In Cell Cluster Lab, your ultimate mission is to arrange various cellular nodes within a restricted geometric grid. Inspired by cutting-edge theories of morphogenesis and self-organizing organic matter, every node you place reacts to its neighbors, shifting states and generating energy.
+
+## How to play
+
+- Tap or click on the grid to place active cellular nodes.
+- Each node type has unique connection properties and energy outputs.
+- Balance your network before the instability timer runs out.
+- Trigger cascading chain reactions to maximize your high score!
+
+## Pro Tips for Maximum Stability
+
+- Keep high-energy nodes spaced apart to prevent systemic overload.
+- Create symmetrical clusters to boost stable emergent behavior bonuses.
+- Plan your moves ahead and watch the real-time resonance meters!`,
+    faqs: [
+      { q: "What is the goal of Cell Cluster Lab?", a: "Place and connect cellular nodes on the grid to maximize energy generation and maintain cluster stability before time expires." },
+      { q: "Are there different node types?", a: "Yes! Nodes range from stable anchors to volatile reactors that yield higher points but require careful spacing." },
+      { q: "Can I play on mobile devices?", a: "Absolutely! The game fully supports touch interactions and scales cleanly to any screen size." },
+      { q: "How is my final score calculated?", a: "Score is based on successful node placements, chain reactions triggered, and overall structural resonance." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
