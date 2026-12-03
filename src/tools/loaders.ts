@@ -17,6 +17,7 @@ export const loaders: Record<string, ToolLoader> = {
   "neon-memory-matrix": () => import("./memory-matrix/Component"),
   "image-compressor-webp": () => import("./image-compressor/Component"),
     "cell-cluster-lab": () => import("./cell-cluster-lab/Component"),
+    "quantum-wireguard-tunnel": () => import("./quantum-wireguard-tunnel/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 
