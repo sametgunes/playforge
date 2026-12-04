@@ -18,6 +18,7 @@ export const loaders: Record<string, ToolLoader> = {
   "image-compressor-webp": () => import("./image-compressor/Component"),
     "cell-cluster-lab": () => import("./cell-cluster-lab/Component"),
     "quantum-wireguard-tunnel": () => import("./quantum-wireguard-tunnel/Component"),
+    "tensor-shift-puzzle": () => import("./tensor-shift-puzzle/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 

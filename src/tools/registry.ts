@@ -213,6 +213,41 @@ Whether you are a networking enthusiast or just looking for a fun way to pass th
       { q: "Does it require any downloads?", a: "No downloads or installations are needed; everything runs inside your modern web browser." }
     ],
   },
+    {
+    slug: "tensor-shift-puzzle",
+    title: "Tensor Shift Puzzle",
+    description: "Align multi-socket memory nodes and open-weight vectors before the quantum collapse!",
+    category: "Puzzle",
+    tags: ["tensor-puzzle","logic-game","memory-matrix"],
+    emoji: "🧠",
+    createdAt: "2026-12-04",
+    article: `## Master the Tensor Shift Matrix
+
+Welcome to Tensor Shift Puzzle, a high-octane logic challenge inspired by next-generation distributed computing architectures and multi-socket memory synchronization! Your goal is to align overlapping tensor nodes and weight vectors on a grid before the post-quantum timer runs out.
+
+As models grow into hundreds of billions of parameters, efficient hardware topology mapping becomes paramount. In this engaging browser puzzle, every move you make ripples across connected registers, changing their states dynamically. Plan your sequence carefully to achieve total synchronization across all nodes.
+
+## How to Play
+
+- Click or tap on any grid cell to toggle its tensor state.
+- Changing a cell also inverts the states of its adjacent neighbors (North, South, East, West).
+- Successfully match all target states or clear the matrix to advance to higher complexity levels.
+- Watch the countdown timer; speed and precision yield bonus score multipliers!
+
+## Pro Tips for High Scores
+
+- Center nodes have more neighbors, making them more disruptive. Tackle corner and edge nodes first to stabilize the outer perimeter.
+- Look for symmetrical patterns in the target layout to reverse-engineer your solution steps.
+- Keep calm under pressure—pre-calculating your final two moves prevents deadlocks.
+
+Whether you are a seasoned systems architect or a casual puzzle enthusiast, Tensor Shift Puzzle offers a quick mental workout that tests your spatial reasoning and pattern recognition skills.`,
+    faqs: [
+      { q: "How do I win a level?", a: "You win by toggling all active nodes into alignment or clearing the grid depending on the active challenge mode before time runs out." },
+      { q: "Why do adjacent cells change when I click one?", a: "This mechanics mimics distributed multi-socket memory updates where state changes propagate across connected bus channels." },
+      { q: "Is this game mobile-friendly?", a: "Yes! The touch-optimized grid adapts smoothly to smartphones, tablets, and desktop browsers." },
+      { q: "Does it require external downloads?", a: "No, Tensor Shift Puzzle runs 100% client-side directly in your browser with zero installation required." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
