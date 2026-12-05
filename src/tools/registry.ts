@@ -248,6 +248,39 @@ Whether you are a seasoned systems architect or a casual puzzle enthusiast, Tens
       { q: "Does it require external downloads?", a: "No, Tensor Shift Puzzle runs 100% client-side directly in your browser with zero installation required." }
     ],
   },
+    {
+    slug: "lattice-vault-quantum-defense",
+    title: "Lattice Vault: Quantum Defense",
+    description: "Deflect invading quantum decryption beams away from your secure core in this fast-paced neon puzzle.",
+    category: "Arcade",
+    tags: ["cryptography","puzzle","arcade","cybersecurity"],
+    emoji: "🛡️",
+    createdAt: "2026-12-05",
+    article: `## Protect the Post-Quantum Cryptographic Vault
+
+As quantum computing advances, classical RSA and elliptic-curve cryptography face catastrophic failure against Shor's algorithm. Enter post-quantum lattice cryptography: geometric shields designed to scatter quantum intrusions across multidimensional space.
+
+In **Lattice Vault**, you are the active defensive supervisor of a quantum-resistant cryptographic lattice. Hostile quantum probes enter from the perimeter, seeking to pierce your Central Key Core. By toggling lattice prisms across the field, you can guide and reflect these beams into protective corner dampeners before they breach your data.
+
+## How to Play
+
+- **Objective**: Prevent incoming quantum beams from colliding with the central vault core (center cell).
+- **Toggle Prisms**: Tap or click any grid mirror to cycle its deflection angle (45° / 135°).
+- **Corner Dampeners**: Route beams safely into the 4 corner absorbers to neutralize threats, score points, and extend your survival streak.
+- **Avoid Core Hits**: Each beam that breaches the central core damages your shield integrity. Lose all shields and the vault is compromised!
+
+## Pro Tips for Maximum Score
+
+- **Anticipate Trajectories**: Pay attention to the pulsing perimeter indicators that signal incoming beam launch vectors.
+- **Create Closed Loops & Corridors**: Setup standard deflection corridors towards corner absorbers before intense multi-beam waves hit.
+- **Combo Multipliers**: Neutralizing multiple beams in rapid succession yields exponential combo score boosts.`,
+    faqs: [
+      { q: "What is the science behind Lattice Vault?", a: "The game is inspired by post-quantum lattice cryptography (like Kyber and Dilithium standardized by NIST), which relies on the mathematical hardness of finding the shortest vector in high-dimensional grids." },
+      { q: "Can I play on mobile devices?", a: "Yes! Lattice Vault is fully responsive and optimized for mobile touch interactions with quick-tap prism switching." },
+      { q: "How does scoring work?", a: "You earn 100 base points for each neutralized beam, multiplied by your current streak, plus survival points for every second your core stays uncompromised." },
+      { q: "Does game speed increase over time?", a: "Yes, probe frequency and beam velocity ramp up every 30 seconds to test your foresight and tactical reflexes." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
