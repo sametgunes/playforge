@@ -20,6 +20,7 @@ export const loaders: Record<string, ToolLoader> = {
     "quantum-wireguard-tunnel": () => import("./quantum-wireguard-tunnel/Component"),
     "tensor-shift-puzzle": () => import("./tensor-shift-puzzle/Component"),
     "lattice-vault-quantum-defense": () => import("./lattice-vault-quantum-defense/Component"),
+    "cartwheel-serpentine": () => import("./cartwheel-serpentine/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 

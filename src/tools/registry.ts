@@ -281,6 +281,35 @@ In **Lattice Vault**, you are the active defensive supervisor of a quantum-resis
       { q: "Does game speed increase over time?", a: "Yes, probe frequency and beam velocity ramp up every 30 seconds to test your foresight and tactical reflexes." }
     ],
   },
+    {
+    slug: "cartwheel-serpentine",
+    title: "Cartwheel Serpentine",
+    description: "Master the physics of wild desert snakes as they cartwheel away from danger in this frantic arcade challenge.",
+    category: "Arcade",
+    tags: ["snake game","arcade physics","reflex game"],
+    emoji: "🐍",
+    createdAt: "2026-12-06",
+    article: `## Master the Art of the Desert Escape
+
+Nature never ceases to surprise, and recent high-speed footage reveals that certain desert snakes can execute a stunning lateral cartwheel to evade predators. In Cartwheel Serpentine, you step into the scales of these agile reptiles, mastering angular momentum and high-speed tumbling across unforgiving sand dunes.
+
+## How to play
+
+- Tap or press spacebar to initiate a cartwheel roll.
+- Time your rolls precisely to leap over rocky obstacles and shifting sand traps.
+- Collect glowing venom shards to boost your speed multiplier.
+- Avoid crashing into boulder formations to keep your survival streak alive.
+
+## Pro Tips for High Scores
+
+Timing is everything in this game. Do not mash the button blindly; watch the terrain ahead and anticipate the rhythm of the dunes. Mastering momentum will allow you to chain multiple cartwheels seamlessly across hazard zones, setting unbeatable high scores on the global leaderboard.`,
+    faqs: [
+      { q: "Simply tap anywhere on the screen or press the Spacebar to trigger a rolling jump.", a: "undefined" },
+      { q: "Yes! The game features full touch controls optimized for smartphones and tablets.", a: "undefined" },
+      { q: "Indeed! Certain desert vipers use a rolling cartwheel motion to escape extreme heat and predators.", a: "undefined" },
+      { q: "Your score increases continuously based on distance traveled, multiplied by shard bonuses.", a: "undefined" }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
