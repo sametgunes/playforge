@@ -21,6 +21,7 @@ export const loaders: Record<string, ToolLoader> = {
     "tensor-shift-puzzle": () => import("./tensor-shift-puzzle/Component"),
     "lattice-vault-quantum-defense": () => import("./lattice-vault-quantum-defense/Component"),
     "cartwheel-serpentine": () => import("./cartwheel-serpentine/Component"),
+    "dark-fiber-critter-cam": () => import("./dark-fiber-critter-cam/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 

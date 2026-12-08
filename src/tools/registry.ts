@@ -310,6 +310,37 @@ Timing is everything in this game. Do not mash the button blindly; watch the ter
       { q: "Your score increases continuously based on distance traveled, multiplied by shard bonuses.", a: "undefined" }
     ],
   },
+    {
+    slug: "dark-fiber-critter-cam",
+    title: "Dark Fiber Critter Cam",
+    description: "Spot elusive urban wildlife hiding in unused fiber optic networks before your bandwidth overheats!",
+    category: "Arcade",
+    tags: ["wildlife","fiber-optic","arcade-game","stealth"],
+    emoji: "🐿️",
+    createdAt: "2026-12-08",
+    article: `## Unseen Life Beneath Our Streets
+
+Welcome to Dark Fiber Critter Cam, an addictive arcade mini-game inspired by the quirky crossover of high-speed telecommunications infrastructure and urban fauna! As cities upgrade their digital backbone, unused conduits of dark fiber become secret underground highways for raccoons, foxes, and rare bioluminescent squirrels. Your mission is to sweep the optical lines, pinpoint thermal anomalies, and snap high-resolution photos of these digital-age critters before they chew through your cables.
+
+## How to Play
+
+- Watch the grid of optical fibers closely for thermal flickers or movement.
+- Tap or click on the exact node where a critter is attempting to bypass security.
+- Successfully capture photos to score points and extend your network bandwidth timer.
+- Avoid false alarms or clicking dead nodes, which drain your remaining bandwidth.
+
+## Pro Tips for High Scores
+
+- Master your peripheral vision: critters tend to spawn rapidly in clusters once you reach higher security tiers.
+- Keep an eye on your thermal stability meter to avoid sudden bandwidth overloads.
+- Play with sound enabled to catch audio telemetry hints when rare nocturnal visitors approach the main trunk line.`,
+    faqs: [
+      { q: "What is Dark Fiber Critter Cam?", a: "It's a fast-paced reaction and spotting game where you monitor optical fiber lines for unexpected urban wildlife activity." },
+      { q: "How do I score higher?", a: "Quickly identify and click the glowing nodes where animals appear. Consecutive successful captures build up a combo multiplier." },
+      { q: "Does this game use real network data?", a: "No, everything runs locally inside your browser using simulated data packets and canvas rendering for peak performance." },
+      { q: "Is it mobile friendly?", a: "Yes! You can tap directly on the screen nodes using any modern smartphone or tablet browser." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
