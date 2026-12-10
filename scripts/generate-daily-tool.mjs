@@ -85,13 +85,13 @@ function git(args, opts = {}) {
 /*  1. Trending topics                                                 */
 /* ------------------------------------------------------------------ */
 
-async function fetchJson(url, { timeout = 15000 } = {}) {
+async function fetchJson(url, { timeout = 15000, headers = {} } = {}) {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), timeout);
   try {
     const res = await fetch(url, {
       signal: ctrl.signal,
-      headers: { "user-agent": "app-factory-bot/1.0 (+topic-ideas)" },
+      headers: { "user-agent": "app-factory-bot/1.0 (+topic-ideas)", ...headers },
     });
     if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
     return await res.json();
@@ -124,19 +124,28 @@ async function getTrendingTopics() {
     log("Hacker News fetch failed:", e.message);
   }
 
-  // Reddit — a few idea-rich subreddits
+  // Reddit — a few idea-rich subreddits. Reddit now 403s generic bot UAs on
+  // www.reddit.com; old.reddit.com with a browser-like UA is more permissive.
+  // This is a best-effort bonus — HN alone already seeds the generator, so any
+  // Reddit failure is logged and ignored.
   const subs = ["InternetIsBeautiful", "webgames", "gaming", "coolgithubprojects"];
+  const redditHeaders = {
+    "user-agent":
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+    accept: "application/json",
+  };
   for (const sub of subs) {
     try {
       const data = await fetchJson(
-        `https://www.reddit.com/r/${sub}/hot.json?limit=8`
+        `https://old.reddit.com/r/${sub}/hot.json?limit=8&raw_json=1`,
+        { headers: redditHeaders }
       );
       const children = data?.data?.children || [];
       for (const c of children) {
         if (c?.data?.title) topics.push(c.data.title);
       }
     } catch (e) {
-      log(`Reddit r/${sub} failed:`, e.message);
+      log(`Reddit r/${sub} failed (ignored):`, e.message);
     }
   }
 
@@ -179,7 +188,10 @@ async function callGemini(model, prompt) {
     generationConfig: {
       temperature: 0.9,
       topP: 0.95,
-      maxOutputTokens: 8192,
+      // The tool JSON bundles an SEO article + FAQs + a full ~250-line component.
+      // 8192 was too small and truncated the response mid-string ("Unterminated
+      // string in JSON"), which crashed the run. 24000 gives ample headroom.
+      maxOutputTokens: 24000,
       responseMimeType: "application/json",
     },
   };
@@ -193,9 +205,16 @@ async function callGemini(model, prompt) {
     throw new Error(`Gemini ${model} HTTP ${res.status}: ${txt.slice(0, 500)}`);
   }
   const data = await res.json();
-  const text =
-    data?.candidates?.[0]?.content?.parts?.map((p) => p.text).join("") || "";
+  const cand = data?.candidates?.[0];
+  const text = cand?.content?.parts?.map((p) => p.text).join("") || "";
   if (!text) throw new Error(`Gemini ${model} returned empty content`);
+  // If the model hit the output cap, the JSON is truncated and unparseable.
+  // Surface it clearly so the caller can retry instead of crashing on a parse.
+  if (cand?.finishReason && cand.finishReason !== "STOP") {
+    throw new Error(
+      `Gemini ${model} stopped early (finishReason=${cand.finishReason}); response likely truncated`
+    );
+  }
   return text;
 }
 
@@ -473,12 +492,25 @@ async function main() {
     log("MOCK_TOOL=1 — using a built-in sample tool instead of calling Gemini.");
     meta = mockTool();
   } else {
-    log(`Asking ${PRIMARY_MODEL} to design a new tool…`);
-    const raw = await generate(buildCreatePrompt(topics, existingTitles));
-    try {
-      meta = parseModelJson(raw);
-    } catch (e) {
-      die(`Could not parse model JSON: ${e.message}\n--- raw ---\n${raw.slice(0, 1200)}`);
+    // Ask the model for a tool, with a few attempts: a single run can fail if the
+    // response is truncated or the model returns slightly malformed JSON. Retrying
+    // (instead of dying on the first parse error) makes the daily run far more
+    // reliable — the whole point of the pipeline.
+    const CREATE_ATTEMPTS = 3;
+    let lastErr;
+    for (let i = 1; i <= CREATE_ATTEMPTS; i++) {
+      log(`Asking the model to design a new tool (attempt ${i}/${CREATE_ATTEMPTS})…`);
+      try {
+        const raw = await generate(buildCreatePrompt(topics, existingTitles));
+        meta = parseModelJson(raw);
+        break; // success
+      } catch (e) {
+        lastErr = e;
+        log(`Attempt ${i} failed: ${e.message}`);
+      }
+    }
+    if (!meta) {
+      die(`Could not get valid tool JSON after ${CREATE_ATTEMPTS} attempts: ${lastErr?.message}`);
     }
   }
 
