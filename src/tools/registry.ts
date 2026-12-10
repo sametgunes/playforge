@@ -341,6 +341,41 @@ Welcome to Dark Fiber Critter Cam, an addictive arcade mini-game inspired by the
       { q: "Is it mobile friendly?", a: "Yes! You can tap directly on the screen nodes using any modern smartphone or tablet browser." }
     ],
   },
+    {
+    slug: "rampocalypse-memory-purge",
+    title: "RAMpocalypse: Memory Purge",
+    description: "Fend off the OOM Killer! Compress matching memory blocks into ZRAM before system RAM overflows.",
+    category: "Arcade",
+    tags: ["memory-game","arcade-reflex","retro-os","puzzle-action"],
+    emoji: "💾",
+    createdAt: "2026-12-10",
+    article: `## Surviving the Digital Memory Storm
+
+Your operating system is under extreme workload stress! Heavy background processes, leaked memory buffers, and runaway allocations are rapidly eating away physical RAM. If total memory pressure reaches 100%, the ruthless kernel Out-Of-Memory (OOM) Killer will strike and crash the system.
+
+In **RAMpocalypse: Memory Purge**, your job is to act as the kernel's real-time memory compaction engine. Group and compress contiguous blocks of Stack, Heap, and Cache before malicious memory leaks lock down your address space.
+
+## How to Play
+
+- **Target Connected Chunks**: Tap or click any group of two or more adjacent memory blocks of identical type (Stack, Heap, or Cache) to compact them into ZRAM.
+- **Purge Red Leaks**: Uncontrolled Memory Leaks (red blocks) expand and cannot be grouped naturally—break adjacent normal blocks to disintegrate leaks nearby.
+- **Monitor Pressure**: Keep the RAM Pressure gauge safely below 100%. Higher scores and longer survivals increase page allocation speed!
+- **Deploy Kernel Tools**:
+  - **Z-Compress**: Crushes the top fragmented layer instantly.
+  - **Garbage Collect (GC)**: Sweeps all rogue leaks across the address bus.
+
+## Pro Tips for Maximum Uptime
+
+- Build large clusters: Clearing 5+ blocks triggers a high-bandwidth burst that drastically lowers system memory pressure.
+- Save your **GC Cycle** power-up for when red leak clusters start clustering near the critical ceiling.
+- Keep an ear on the telemetry alarm—the alert sounds intensify whenever memory load passes 80%!`,
+    faqs: [
+      { q: "What causes the game to end?", a: "The game ends in an OOM Kernel Panic when the system Memory Pressure reaches 100% or when uncompressed blocks overflow the top of the memory bank." },
+      { q: "How do red Memory Leaks work?", a: "Red leak blocks do not match with each other. You must clear adjacent healthy blocks (Heap, Stack, or Cache) to vaporize neighboring leaks." },
+      { q: "What do the emergency tools do?", a: "Z-Compress flushes the topmost fragmented row into virtual swap, while Garbage Collect instantly scans and eliminates all red memory leaks on screen." },
+      { q: "Does the game get faster over time?", a: "Yes. Every level increases base RAM allocation speed, requiring quicker pattern recognition and tighter cluster combos." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 

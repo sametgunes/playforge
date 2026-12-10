@@ -22,6 +22,7 @@ export const loaders: Record<string, ToolLoader> = {
     "lattice-vault-quantum-defense": () => import("./lattice-vault-quantum-defense/Component"),
     "cartwheel-serpentine": () => import("./cartwheel-serpentine/Component"),
     "dark-fiber-critter-cam": () => import("./dark-fiber-critter-cam/Component"),
+    "rampocalypse-memory-purge": () => import("./rampocalypse-memory-purge/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 
