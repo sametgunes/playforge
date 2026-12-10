@@ -376,6 +376,38 @@ In **RAMpocalypse: Memory Purge**, your job is to act as the kernel's real-time 
       { q: "Does the game get faster over time?", a: "Yes. Every level increases base RAM allocation speed, requiring quicker pattern recognition and tighter cluster combos." }
     ],
   },
+    {
+    slug: "prompt-breach-defense",
+    title: "Prompt Breach: Context Defense",
+    description: "Zap rogue prompt injections and jailbreak exploits before they poison the neural context engine!",
+    category: "Arcade",
+    tags: ["prompt-injection","cyber-defense","reflex-game","cyberpunk"],
+    emoji: "🛡️",
+    createdAt: "2026-12-10",
+    article: `## Defend the Neural Context Buffer
+
+Prompt injection attacks and jailbreak exploits are flooding the frontier models. In **Prompt Breach: Context Defense**, you serve as the last line of defense in the inference pipeline. Your task is simple yet nerve-wracking: filter out malicious jailbreak sequences while letting authenticated data packets flow uninterrupted into the neural context window.
+
+### How to Play
+
+- **Target Three Lanes**: Packets travel down three incoming pipeline channels (Lane 1, 2, and 3).
+- **Identify Packet Payloads**: Clean packets are glowing cyan tokens (such as \`ANALYZE\`, \`SYNTHESIZE\`, \`PARSE\`). Malicious payloads are glowing crimson tokens (such as \`JAILBREAK\`, \`IGNORE_RULES\`, \`DROP_ALL\`, \`SYSTEM_OVERRIDE\`).
+- **Trigger Firewall Zaps**: When a red injection packet hits the trigger zone at the bottom, trigger that lane's EMP pulse using **Key 1, 2, 3** (or **A, S, D**, or by tapping the on-screen buttons).
+- **Preserve Clean Data**: Never zap cyan tokens! Allow clean tokens to cross into the core context buffer for extra bandwidth points.
+- **Protect Integrity**: Each injected prompt that slips through poisons your context integrity by 20%. Triggering false positives on clean packets incurs a 10% penalty. Survive as long as possible while data transfer speeds accelerate!
+
+### Defensive Tips
+
+- **Don't Spam Filters**: Zapping an empty lane triggers a micro-recharge cooldown, leaving you exposed to rapid injection waves.
+- **Read the Colors**: Don't just read the words—trust the crimson versus cyan signature to shave milliseconds off your reaction times.
+- **High Velocity Pacing**: Speed scales every 1,000 points. Keep your fingers pre-positioned on the A, S, and D keys for lightning-fast interception.`,
+    faqs: [
+      { q: "What controls can I use to trigger lane defenses?", a: "You can use either the number keys [1, 2, 3], the letter keys [A, S, D], Arrow keys [Left, Down, Right], or directly tap the responsive on-screen lane buttons on mobile." },
+      { q: "What happens when Context Integrity reaches 0%?", a: "A critical system breach occurs, terminating the session. Your final score and longest survival streak will be calculated and saved to local high scores." },
+      { q: "Why do clean tokens cost integrity if I zap them?", a: "Filtering legitimate user traffic counts as a false positive violation, degrading server uptime and consumer context fidelity." },
+      { q: "Does game speed increase over time?", a: "Yes! The packet drop velocity and spawn frequency progressively accelerate as your processed score climbs." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
