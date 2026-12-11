@@ -24,6 +24,7 @@ export const loaders: Record<string, ToolLoader> = {
     "dark-fiber-critter-cam": () => import("./dark-fiber-critter-cam/Component"),
     "rampocalypse-memory-purge": () => import("./rampocalypse-memory-purge/Component"),
     "prompt-breach-defense": () => import("./prompt-breach-defense/Component"),
+    "nodemesh-fault-bypass": () => import("./nodemesh-fault-bypass/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 

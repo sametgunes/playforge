@@ -408,6 +408,39 @@ Prompt injection attacks and jailbreak exploits are flooding the frontier models
       { q: "Does game speed increase over time?", a: "Yes! The packet drop velocity and spawn frequency progressively accelerate as your processed score climbs." }
     ],
   },
+    {
+    slug: "nodemesh-fault-bypass",
+    title: "NodeMesh: Fault Bypass",
+    description: "Reroute live industrial data packets around catastrophic node failures before the power grid blacks out.",
+    category: "Reflex",
+    tags: ["network-simulator","cyber-defense","routing-puzzle","arcade"],
+    emoji: "⚡",
+    createdAt: "2026-12-11",
+    article: `## Industrial Network Resilience in Real-Time
+
+Modern automated infrastructure relies heavily on fault-tolerant industrial ethernet and fieldbus networks. When critical switches fail, automated redundancy protocols must divert telemetry instantaneously to prevent physical catastrophe. **NodeMesh: Fault Bypass** puts you directly into the role of an emergency network controller managing critical telemetry under extreme hardware failure conditions.
+
+Data packets stream continuously from sensor arrays on the left toward SCADA industrial controllers on the right. Environmental hazards, hardware fatigue, and zero-day overloads constantly corrupt and overheat network nodes. Your mission is to dynamically route high-priority data payloads through redundant backup paths while isolating fried hardware before systemic packet loss crashes the facility.
+
+## How to Play
+
+- **Route Telemetry:** Click or tap any operational switch node to cycle its outbound routing direction (Forward, Up-Diagonal, or Down-Diagonal).
+- **Isolate Faults:** When a node turns red and enters a FAULT state, any packet that collides with it will be destroyed, spiking System Instability.
+- **Emergency Reboot:** Click a faulty node directly to initiate an emergency reboot cycle, clearing the fault before network congestion spirals.
+- **Maintain Grid Stability:** Prevent packet loss from exceeding 100% capacity while routing as many terabits as possible.
+
+## Tactical Grid Tips
+
+- **Create Defensive Diverters:** Anticipate failures by building diagonal bypass lanes across central lanes rather than relying on straight horizontal lines.
+- **Prioritize Clear Routes:** Rerouting packets away from an impending fault is faster than waiting for a full node reboot.
+- **Watch the Wave Frequency:** As your operational uptime increases, packet injection rates speed up exponentially—keep your eyes scanning from left to right.`,
+    faqs: [
+      { q: "What happens when a packet hits a faulty node?", a: "The packet is lost and system instability increases by 15%. If instability reaches 100%, total grid blackout triggers a game over." },
+      { q: "How do I change the direction of a switch node?", a: "Simply click or tap on an active switch node. Each tap cycles the outbound arrow between Straight, Up-Diagonal, and Down-Diagonal." },
+      { q: "How do I repair or clear a faulty node?", a: "Tap directly on the flashing red node. This immediately schedules an emergency hardware diagnostic and clears the fault." },
+      { q: "Can I play NodeMesh on mobile devices?", a: "Yes. NodeMesh features responsive touch controls and auto-scales to any tablet or smartphone screen." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
