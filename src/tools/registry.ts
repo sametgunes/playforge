@@ -441,6 +441,38 @@ Data packets stream continuously from sensor arrays on the left toward SCADA ind
       { q: "Can I play NodeMesh on mobile devices?", a: "Yes. NodeMesh features responsive touch controls and auto-scales to any tablet or smartphone screen." }
     ],
   },
+    {
+    slug: "beacon-breach",
+    title: "Beacon Breach: Radio Intercept",
+    description: "Rotate your directional antenna, intercept encrypted WPA3 handshakes, and blast rogue deauth attacks before breach.",
+    category: "Arcade",
+    tags: ["cyber-defense","radar-game","wifi-arcade","crypto-reflex"],
+    emoji: "📡",
+    createdAt: "2026-12-12",
+    article: `## The Airwaves Are Under Siege
+
+Wireless spectrum is never truly silent. In **Beacon Breach**, you step into the role of a tactical network security analyst operating a high-frequency directional spectrum analyzer. Unregistered rogue access points and exploit payloads are flooding your sector with pre-auth deauth storms and compromised SAE handshakes. Your objective: sweep the frequencies, harvest critical cryptographic keys, and vaporize malicious packet floods before your hub's intrusion detection threshold collapses.
+
+## How to Play
+
+- **Aim Antenna**: Move your mouse or touch and drag on mobile to rotate your directional interceptor dish.
+- **Neutralize Threats**: Malicious red deauth spikes will degrade your perimeter integrity if they impact your core. Point your beam directly at them to fire focused microwave pulses and dismantle them.
+- **Harvest Keys**: Intercept cyan and gold authentication handshakes to score massive data bounties and charge your EMP burst.
+- **Trigger EMP (Spacebar / EMP Button)**: When charged to 100%, deploy a full-spectrum EMP shockwave that wipes all active malicious vectors instantly.
+- **Survive Endless Waves**: Rogue transmitters spawn faster, alter flight trajectories, and transmit stealth packet volleys as your score ascends.
+
+## Tactical Tips
+
+- **Prioritize Speed**: Red payloads travel fast and punch hard. Sweep them first before pursuing stray handshake tokens.
+- **Bank Your EMP**: Save your full-spectrum wipe for when three or more rogue vectors converge simultaneously.
+- **Lead the Target**: Interception beams take a split second to lock frequency; align your dish slightly ahead of fast-drifting signals.`,
+    faqs: [
+      { q: "What inspired the gameplay mechanics?", a: "The game takes creative cues from real-world WPA2/WPA3 Wi-Fi authentication vulnerabilities, rogue access point hunting, and classic radar-based arcade interceptors." },
+      { q: "Can I play with touch controls on mobile?", a: "Yes! Drag anywhere on the radar screen to smoothly steer your antenna, and tap the EMP button when your battery is charged." },
+      { q: "How is the high score saved?", a: "Your peak cryptanalyst score is stored locally in your browser's localStorage, persisting across page reloads without requiring an account." },
+      { q: "Does sound work on all browsers?", a: "Audio is synthesized natively through the browser Web Audio API upon your first tap or click. You can also toggle audio off at any moment." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 

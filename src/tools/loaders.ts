@@ -25,6 +25,7 @@ export const loaders: Record<string, ToolLoader> = {
     "rampocalypse-memory-purge": () => import("./rampocalypse-memory-purge/Component"),
     "prompt-breach-defense": () => import("./prompt-breach-defense/Component"),
     "nodemesh-fault-bypass": () => import("./nodemesh-fault-bypass/Component"),
+    "beacon-breach": () => import("./beacon-breach/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 
