@@ -26,6 +26,7 @@ export const loaders: Record<string, ToolLoader> = {
     "prompt-breach-defense": () => import("./prompt-breach-defense/Component"),
     "nodemesh-fault-bypass": () => import("./nodemesh-fault-bypass/Component"),
     "beacon-breach": () => import("./beacon-breach/Component"),
+    "cryo-pulse-thermal-defense": () => import("./cryo-pulse-thermal-defense/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 

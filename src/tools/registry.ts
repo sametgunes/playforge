@@ -473,6 +473,38 @@ Wireless spectrum is never truly silent. In **Beacon Breach**, you step into the
       { q: "Does sound work on all browsers?", a: "Audio is synthesized natively through the browser Web Audio API upon your first tap or click. You can also toggle audio off at any moment." }
     ],
   },
+    {
+    slug: "cryo-pulse-thermal-defense",
+    title: "Cryo-Pulse: Thermal Defense",
+    description: "Quench hyper-heating silicon hotspots with precision radiative cooling before thermal runaway hits critical.",
+    category: "Arcade",
+    tags: ["thermal-management","arcade-game","reaction-game","physics-arcade"],
+    emoji: "❄️",
+    createdAt: "2026-12-13",
+    article: `## Master the Art of Thermal Dissipation
+
+Modern high-density compute cores generate astronomical thermal loads. In **Cryo-Pulse: Thermal Defense**, you command a next-generation radiative micro-cooler tasked with preventing catastrophic thermal runaway. Fiery heat anomalies erupt across the substrate, expanding aggressively toward critical meltdown temperatures. Guide your sub-zero cooling probe to siphon thermal energy, vent supercritical steam, and freeze volatile thermal cores before the system breaches 100°C.
+
+## How to Play
+
+- **Track & Cool**: Guide your cryo-emitter over radiant hotspots using your mouse or finger. Hotspots inside your cryo-aura rapidly lose heat, venting steam particles.
+- **Freeze & Shatter**: Drop a hotspot's internal heat below 15°C to freeze it solid, converting dangerous thermal energy into crystallizing score combos.
+- **Prevent Meltdown**: Unchecked hotspots swell to 100°C and detonate, sending hazardous thermal shockwaves that spike overall system temperature.
+- **Trigger Cryo-Nova**: As you dissipate heat, your coolant gauge fills. Tap the Nova button or press [Space] to flash-freeze the entire board in an emergency.
+- **Survive the Influx**: Manage escalating heat waves, roving thermal pulses, and volatile micro-flares as AI workload intensity scales.
+
+## Pro Cooling Strategies
+
+- Prioritize expanding red clusters; smaller embers deal less damage if they detonate.
+- Group freezing anomalies together to trigger daisy-chained cryo-fractures for exponential bonus points.
+- Save your Cryo-Nova blast for multi-eruption emergencies when core temperature climbs past 85°C.`,
+    faqs: [
+      { q: "How do I trigger the Cryo-Nova blast?", a: "Once your Cryo-Tank reaches 100% through absorbing heat, tap the 'VAPOR NOVA' button on-screen or press the Spacebar on your keyboard." },
+      { q: "What causes Game Over?", a: "When system core temperature breaches 100.0°C, thermal runaway triggers and the chip shuts down." },
+      { q: "Can I play on mobile or touchscreen devices?", a: "Yes! Touch and drag your finger across the arena to steer the cryo-probe directly under incoming heat anomalies." },
+      { q: "Is audio enabled by default?", a: "Sound is muted initially to respect browser autoplay policies; click the sound toggle button in the top bar to enable synthesized sound effects." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
