@@ -505,6 +505,39 @@ Modern high-density compute cores generate astronomical thermal loads. In **Cryo
       { q: "Is audio enabled by default?", a: "Sound is muted initially to respect browser autoplay policies; click the sound toggle button in the top bar to enable synthesized sound effects." }
     ],
   },
+    {
+    slug: "seismokey-sensor-spy",
+    title: "SeismoKey: Keystroke Spy",
+    description: "Intercept typing vibrations from laptop motion sensors in this cyber-acoustic reflex rhythm game.",
+    category: "Reflex",
+    tags: ["cybersecurity","rhythm-game","reflex-test","keystroke-dynamics"],
+    emoji: "📡",
+    createdAt: "2026-12-14",
+    article: `## Unmasking the Motion Sensor Side-Channel
+
+Recent cybersecurity research proved that built-in laptop accelerometers can detect microscopic chassis vibrations to reconstruct keystrokes without microphone permissions. **SeismoKey: Keystroke Spy** transforms this covert acoustic attack vector into a high-octane cyber-defense reflex arcade game.
+
+Your mission is to analyze seismic keyboard spikes in real time. Incoming vibration waves emanate from four keyboard zones toward the central sensor hub. Intercept each shockwave at the exact microsecond it crosses the target threshold to reconstruct stolen credentials before the defense firewall locks your connection.
+
+## How to Play
+
+- **Target incoming waves:** Seismic pulses travel inward from 4 directions (Left, Down, Up, Right) corresponding to keyboard zones.
+- **Strike the intercept keys:** Press **A / S / K / L** or **Arrow Keys** (or tap the 4 on-screen sensor pads on mobile/touch devices) right as each pulse aligns with the central sensor ring.
+- **Maintain signal sync:** Hitting notes in the sweet spot awards high scores, builds the decrypt multiplier, and decodes target password fragments.
+- **Prevent buffer overflow:** Misses cause acoustic noise to build. If signal distortion reaches 100%, the target device engages an emergency lockdown.
+
+## Pro Analyst Tips
+
+- **Listen to the acoustic clack:** Toggle audio on to train your ear—each directional key has a distinctive pitch.
+- **Watch streak thresholds:** Combos of 10x and 25x multiply decryption speed and purge residual signal noise.
+- **Stay centered:** Don't panic tap; early misfires increase signal distortion just like misses.`,
+    faqs: [
+      { q: "Can laptop motion sensors really spy on keystrokes?", a: "Yes! Modern device accelerometers are sensitive enough to measure minute vibrational chassis harmonics caused by individual finger strikes on a laptop keyboard." },
+      { q: "Can I play on mobile or touchscreen?", a: "Absolutely. Responsive touch pads at the bottom of the screen allow full high-speed play on smartphones and tablets." },
+      { q: "How is the score calculated?", a: "Score combines hit precision (Perfect vs Good), active combo multipliers, and bonuses for fully deciphered credential hashes." },
+      { q: "Does sound require special permissions?", a: "No external files or permissions needed. Sound is synthesized locally in your browser using the HTML5 Web Audio API on first interaction." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
