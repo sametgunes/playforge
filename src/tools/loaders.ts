@@ -29,6 +29,7 @@ export const loaders: Record<string, ToolLoader> = {
     "cryo-pulse-thermal-defense": () => import("./cryo-pulse-thermal-defense/Component"),
     "seismokey-sensor-spy": () => import("./seismokey-sensor-spy/Component"),
     "loop-engineer-synth": () => import("./loop-engineer-synth/Component"),
+    "cloud-strata-glider": () => import("./cloud-strata-glider/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 

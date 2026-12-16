@@ -569,6 +569,38 @@ Whether you are a casual gamer looking for a relaxing sensory experience or a rh
       { q: "Does it use sound effects?", a: "Yes, it uses the browser's native Web Audio API to generate custom polyphonic synth tones dynamically as you play." }
     ],
   },
+    {
+    slug: "cloud-strata-glider",
+    title: "Cloud Strata Glider",
+    description: "Navigate dynamic volumetric cloud strata, dodge electric storm fronts, and ride thermal updrafts to survive.",
+    category: "Arcade",
+    tags: ["cloud-glider","flight-arcade","procedural-sky","reflex-game"],
+    emoji: "✈️",
+    createdAt: "2026-12-16",
+    article: `## Take Flight Through Dynamic Cloud Strata
+
+Cloud Strata Glider puts you in the cockpit of an ultra-light carbon glider slicing through procedurally generated atmospheric layers. Inspired by real-time volumetric atmospheric simulation, this browser arcade game challenges your reflexes and environmental awareness as storm fronts roll in and thermal drafts push you off course.
+
+## How to Play
+
+- Tap or hold the screen, press the Spacebar, or click your mouse to engage your glider's thermal thruster and gain altitude.
+- Release to glide smoothly downward under gravity's pull.
+- Collect glowing Golden Energy Cores drifting in the cloud canyons to recharge your fuel and boost your combo score.
+- Avoid dark violet thunderheads and crackling lightning shafts; a direct collision will critically damage your wings.
+- Stay within the safe atmospheric corridor—flying too high will stall your wings in thin air, while plummeting too low sends you into the turbulent fog abyss.
+
+## Pro Glider Tips
+
+- **Pulsed Ascents:** Don't hold the thruster constantly. Gentle micro-taps maintain your altitude near the center line with minimum risk of stalling.
+- **Storm Anticipation:** Watch the horizon for early electrical discharges; storm walls always flash dimly before becoming lethal obstacles.
+- **Chain Multipliers:** Grabbing three energy cores in rapid succession activates an Overdrive Shield, making you temporarily invulnerable to electrical static.`,
+    faqs: [
+      { q: "How do I control the glider on mobile devices?", a: "Simply tap and hold anywhere on the screen to gain altitude, and let go to glide down." },
+      { q: "What happens when my shield is active?", a: "Collecting multiple energy cores fills your Overdrive bar. When full, you become invulnerable for 4 seconds, destroying lightning obstacles on impact." },
+      { q: "Does the game get progressively harder?", a: "Yes. As your distance increases, wind speeds accelerate, cloud gaps narrow, and lightning discharges pulse more frequently." },
+      { q: "Is my high score saved automatically?", a: "Yes, your top distance record is saved locally on your device using browser local storage." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
