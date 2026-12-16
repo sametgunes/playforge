@@ -28,6 +28,7 @@ export const loaders: Record<string, ToolLoader> = {
     "beacon-breach": () => import("./beacon-breach/Component"),
     "cryo-pulse-thermal-defense": () => import("./cryo-pulse-thermal-defense/Component"),
     "seismokey-sensor-spy": () => import("./seismokey-sensor-spy/Component"),
+    "loop-engineer-synth": () => import("./loop-engineer-synth/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 

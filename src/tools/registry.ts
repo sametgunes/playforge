@@ -538,6 +538,37 @@ Your mission is to analyze seismic keyboard spikes in real time. Incoming vibrat
       { q: "Does sound require special permissions?", a: "No external files or permissions needed. Sound is synthesized locally in your browser using the HTML5 Web Audio API on first interaction." }
     ],
   },
+    {
+    slug: "loop-engineer-synth",
+    title: "Loop Engineer Synth",
+    description: "Master polyrhythmic loop engineering by timing beats in this addictive audio-visual browser rhythm puzzle.",
+    category: "Arcade",
+    tags: ["rhythm game","audio synth","loop engineering","browser arcade"],
+    emoji: "🎵",
+    createdAt: "2026-12-16",
+    article: `## Master the Art of Loop Engineering
+
+Welcome to Loop Engineer Synth, the ultimate audio-visual timing challenge inspired by the principles of precise loop engineering and cyclic harmony. In this fast-paced arcade game, your goal is to synchronize rotating nodes with pulsing audio pulses to create a seamless, uninterrupted loop without dropping the rhythm.
+
+Whether you are a casual gamer looking for a relaxing sensory experience or a rhythm enthusiast seeking to test your reflexes against complex polyrhythms, Loop Engineer Synth offers endless replayability. The difficulty scales dynamically as new tracks and frequencies are introduced, demanding absolute focus and timing precision.
+
+## How to Play
+
+- Click or tap the screen when the orbital ring aligns with the pulsing target node.
+- Maintain your streak to unlock higher audio frequencies and richer synth harmonies.
+- Avoid missing beats to prevent your core stability meter from dropping to zero.
+
+## Pro Tips for High Scores
+
+- Trust your muscle memory and listen closely to the underlying audio cues rather than relying purely on visual timing.
+- Keep your focus centered on the primary beat anchor when multiple tracks start spinning simultaneously.`,
+    faqs: [
+      { q: "Is Loop Engineer Synth free to play?", a: "Yes! The game runs entirely in your browser without requiring any downloads or account creation." },
+      { q: "Can I play on mobile devices?", a: "Absolutely. The game fully supports touch input and is responsive across smartphones, tablets, and desktops." },
+      { q: "How do I unlock new audio layers?", a: "Successfully hitting beats builds up your streak multiplier, automatically layering new synth tracks into your loop." },
+      { q: "Does it use sound effects?", a: "Yes, it uses the browser's native Web Audio API to generate custom polyphonic synth tones dynamically as you play." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
