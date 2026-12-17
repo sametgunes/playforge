@@ -30,6 +30,7 @@ export const loaders: Record<string, ToolLoader> = {
     "seismokey-sensor-spy": () => import("./seismokey-sensor-spy/Component"),
     "loop-engineer-synth": () => import("./loop-engineer-synth/Component"),
     "cloud-strata-glider": () => import("./cloud-strata-glider/Component"),
+    "md5-auth-bypass": () => import("./md5-auth-bypass/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 

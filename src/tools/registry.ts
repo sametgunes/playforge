@@ -601,6 +601,39 @@ Cloud Strata Glider puts you in the cockpit of an ultra-light carbon glider slic
       { q: "Is my high score saved automatically?", a: "Yes, your top distance record is saved locally on your device using browser local storage." }
     ],
   },
+    {
+    slug: "md5-auth-bypass",
+    title: "MD5 Auth Bypass",
+    description: "Intercept incoming database login requests and patch vulnerable MD5 credential hashes before time runs out!",
+    category: "Arcade",
+    tags: ["security","retro","arcade","reflex"],
+    emoji: "🛡️",
+    createdAt: "2026-12-17",
+    article: `## Protect the Database from Vulnerable Logins
+
+Welcome to MD5 Auth Bypass, a high-octane security-themed arcade game inspired by recent vulnerability disclosures and administrative database patches. In this fast-paced challenge, incoming connection threads stream toward your authentication gateway. Many of these legacy requests rely on outdated MD5 password hashes or brute-forceable tokens that need immediate remediation.
+
+Your mission is to inspect incoming authentication packets and apply the correct security patch or discard malicious payloads before the system reaches critical load. With each successful patch, you reinforce the perimeter and earn system integrity points.
+
+## How to play
+
+- Watch the incoming login requests stream across your security dashboard.
+- Click or tap the correct patch action (e.g., Upgrade to Argon2, Reject MD5, or Throttle IP) corresponding to the packet type.
+- Maintain your combo streak to multiply your score and prevent server meltdown.
+- Survive for 60 seconds against escalating traffic speeds to win the round.
+
+## Pro Tips for High Scores
+
+- Stay focused on color-coded packet alerts so you can react instantly without reading every line.
+- Practice rhythm tapping when packet velocity increases during the final 20 seconds.
+- Avoid misclicks; false patches drain your security buffer immediately.`,
+    faqs: [
+      { q: "What is MD5 Auth Bypass?", a: "It's a retro arcade mini-game where players triage simulated database authentication packets and apply security patches under time pressure." },
+      { q: "How do I score higher?", a: "Maintain a continuous patch streak to build your multiplier while avoiding incorrect security actions that drain health." },
+      { q: "Is this based on real security concepts?", a: "Yes, it draws light inspiration from database connection pool hardening and legacy hash migration challenges." },
+      { q: "Can I play on mobile devices?", a: "Absolutely! The interface is fully responsive and optimized for touch inputs as well as desktop mouse clicks." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
