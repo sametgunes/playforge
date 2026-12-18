@@ -634,6 +634,40 @@ Your mission is to inspect incoming authentication packets and apply the correct
       { q: "Can I play on mobile devices?", a: "Absolutely! The interface is fully responsive and optimized for touch inputs as well as desktop mouse clicks." }
     ],
   },
+    {
+    slug: "sdr-wavelock",
+    title: "SDR WaveLock: RF Demodulator",
+    description: "Tune frequency and amplitude to intercept raw radio bursts before your signal buffer crashes.",
+    category: "Reflex",
+    tags: ["sdr","radio-tuner","oscilloscope","waveform-game"],
+    emoji: "📻",
+    createdAt: "2026-12-18",
+    article: `## Intercept the Airwaves
+
+Inspired by the rise of ultra-cheap software-defined radio (SDR) and firmware RF hacks, **SDR WaveLock** puts you behind the digital oscilloscope of a clandestine spectrum interceptor. Raw, unmodulated telemetry packets are flooding your antenna array. If packets pass through without being demodulated, your buffer will overflow and blow the connection.
+
+Your mission: match your local oscillator's frequency and peak amplitude to lock onto incoming carrier bursts before they slip off the analyzer.
+
+## How to Play
+
+- **Drag or Touch the Scope**: Move left/right to adjust wave **Frequency** (oscillation density). Move up/down to adjust **Amplitude** (peak height).
+- **Match the Carrier**: Align your amber receiver wave with the incoming cyan packet wave as it crosses the central demodulation bracket.
+- **Hold the Lock**: Keep fidelity above 85% inside the capture gate until the telemetry ring fills (0.2s) to decode the packet.
+- **Beware of Jammers**: Red carrier bursts are malicious interference pulses. Avoid matching them to prevent instant buffer degradation.
+- **Preserve Buffer (SNR)**: Missed packets drain your Signal-to-Noise Ratio (SNR). Decode green priority packets to restore corrupted buffer capacity.
+
+## Pro Tuning Tips
+
+- **Anchor on Frequency First**: Match the number of sine cycles before fine-tuning amplitude.
+- **Lead the Burst**: Watch the incoming packet speed and preset your wave parameters right before it enters the center demodulator window.
+- **Chain Locks for Combos**: Rapid consecutive decodes trigger a multiplier bonus, launching your telemetry score into the stratosphere.`,
+    faqs: [
+      { q: "What do Frequency and Amplitude represent here?", a: "Frequency controls how many wave peaks span the oscilloscope window, while Amplitude controls the height from peak to valley. Matching both reproduces the exact carrier wave." },
+      { q: "How do I avoid jammer packets?", a: "Jammers glow bright crimson. Simply shift your frequency or amplitude away from the jammer's wave pattern until it clears the detection zone." },
+      { q: "Can I play on touchscreen devices?", a: "Yes! Direct touch dragging on the oscilloscope pad provides smooth, natural control over both axes simultaneously." },
+      { q: "Why is there no audio playing?", a: "Browsers require a user interaction to enable the Web Audio API. Tap the 'Audio: ON/OFF' toggle or click the canvas to enable real-time synthesizer feedback." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
