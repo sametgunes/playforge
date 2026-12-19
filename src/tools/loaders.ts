@@ -32,6 +32,7 @@ export const loaders: Record<string, ToolLoader> = {
     "cloud-strata-glider": () => import("./cloud-strata-glider/Component"),
     "md5-auth-bypass": () => import("./md5-auth-bypass/Component"),
     "sdr-wavelock": () => import("./sdr-wavelock/Component"),
+    "swarm-triage": () => import("./swarm-triage/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 

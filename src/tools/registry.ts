@@ -668,6 +668,39 @@ Your mission: match your local oscillator's frequency and peak amplitude to lock
       { q: "Why is there no audio playing?", a: "Browsers require a user interaction to enable the Web Audio API. Tap the 'Audio: ON/OFF' toggle or click the canvas to enable real-time synthesizer feedback." }
     ],
   },
+    {
+    slug: "swarm-triage",
+    title: "Swarm Triage: P2P Data Rush",
+    description: "Triage incoming torrent peer streams, purge poisoned blocks, and sustain maximum swarm ratio in this fast-paced reflex arcade.",
+    category: "Reflex",
+    tags: ["torrent","cyberpunk","reflex-game","p2p"],
+    emoji: "⚡",
+    createdAt: "2026-12-19",
+    article: `## The P2P Swarm is Under Attack
+
+Decentralized archives rely on volunteer nodes to triage incoming piece streams, weed out poisoned byte hashes, and seed verified blocks to starving peers. In **Swarm Triage: P2P Data Rush**, you sit at the edge cache router of an underground archive tracker under intense network pressure.
+
+Incoming data blocks stream down four high-bandwidth peer lanes. Valid pieces must be captured right as they pass through the triage buffer line to build complete archive payload stripes. But malicious nodes are injecting corrupted, poisoned hashes into the swarm. Ingesting one corrupt block contaminates your cache memory, while missing clean pieces degrades your swarm ratio.
+
+## How to Play
+
+- **Desktop Controls**: Use keys **[D] [F] [J] [K]** (or **[1] [2] [3] [4]**) to ingest valid chunks in lanes 1 through 4 when they enter the glowing buffer zone. Press **[Spacebar]** to trigger the swarm purge and annihilate any corrupted blocks entering the triage band.
+- **Mobile / Touch Controls**: Tap the 4 blue **Lane Ingest** buttons at the bottom when valid packets reach the target rings. Tap the glowing red **PURGE** button when a red glitch block enters the triage horizon.
+- **Combos**: Hitting pieces cleanly builds your **Swarm Multiplier** up to 8x and maximizes your transfer rate (Gbps).
+- **Health**: Contaminated cache blocks drain archive integrity. Reach 0% integrity or drop too many critical pieces and the swarm collapses!
+
+## High-Ratio Seeding Tips
+
+- Prioritize poisoned blocks: an accidental ingestion punishes your integrity far more severely than a single dropped byte.
+- Watch the pulse: chunks accelerate as your throughput tier rises past 10 Gbps.
+- Use peripheral vision to anticipate simultaneous drops across interleaved peer lanes.`,
+    faqs: [
+      { q: "What do the different colored blocks represent?", a: "Cyan, emerald, violet, and amber blocks represent verified piece payloads across peer lanes. Flickering red blocks with warning glyphs represent corrupted or poisoned swarm injection attempts." },
+      { q: "How does the Purge mechanic work?", a: "Hitting Purge (Spacebar or the red button) instantly incinerates any corrupted chunk currently inside the active triage band, granting bonus swarm credits." },
+      { q: "Can I play with a mechanical keyboard?", a: "Yes! Keys [D] [F] [J] [K] or [1] [2] [3] [4] map to lanes 1-4, and [Spacebar] fires the Purge pulse for lightning-fast tactile response." },
+      { q: "Is my high score saved locally?", a: "Yes, your top throughput and highest archive score are automatically cached in your browser's local storage." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
