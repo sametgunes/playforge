@@ -701,6 +701,39 @@ Incoming data blocks stream down four high-bandwidth peer lanes. Valid pieces mu
       { q: "Is my high score saved locally?", a: "Yes, your top throughput and highest archive score are automatically cached in your browser's local storage." }
     ],
   },
+    {
+    slug: "rabbit-hole-hyperdive",
+    title: "Rabbit Hole: Hyperdive",
+    description: "Dive down an infinite hyperlink tunnel! Dodge firewall glitches and harvest data orbs in high-speed pseudo-3D.",
+    category: "Reflex",
+    tags: ["tunnel-runner","reflex-game","cyberpunk","arcade"],
+    emoji: "🕳️",
+    createdAt: "2026-12-20",
+    article: `## Fall Down the Infinite Information Vortex
+
+Inspired by late-night browsing spirals and high-speed information diets, **Rabbit Hole: Hyperdive** tests your raw reflexes inside a pulsating pseudo-3D data conduit. As you plunge deeper into the algorithmic tunnel, the speed intensifies, firewall hazards shift dynamically, and glowing knowledge orbs beckon you to risk everything for a high-score streak.
+
+### How to Play
+
+- **Steer**: Use the **Left/Right Arrow keys**, **A/D**, or drag your finger / pointer on screen to rotate your probe along the tunnel perimeter.
+- **Dodge**: Avoid red firewall arcs. Crashing into one strips away a shield layer and breaks your multiplier chain.
+- **Harvest**: Align your vessel with golden knowledge orbs to rack up points and charge your Hyperdrive gauge.
+- **Hyperdrive**: Once your power cell reaches 100%, tap **Space** or press the on-screen **WARP** button to blast into temporary invulnerability at supersonic speed.
+
+### Pro Diving Tips
+
+- **Anticipate the Rings**: Keep your eyes focused at the center vanishing point rather than directly on your probe. Reading barrier patterns early gives you time to choose the shortest angular detour.
+- **Maintain Multipliers**: Consecutive orb collections escalate your score multiplier up to 8x. Sacrificing a tricky orb is always better than eating a direct firewall hit.
+- **Bank Hyperdrive for Swarms**: Save your warp trigger for dense barrier clusters or when cornered near the outer edges.
+
+Climb down as deep as your nerves can take you, break the community depth record, and see how long you can survive the endless digital rabbit hole!`,
+    faqs: [
+      { q: "How does the controls work on mobile devices?", a: "On touchscreens, tap and drag anywhere horizontally on the canvas to steer smoothly, or use the dedicated Left, Right, and Warp buttons." },
+      { q: "What happens when your shields hit zero?", a: "Your probe desynchronizes and the session ends. Your depth and high score are automatically archived to local storage." },
+      { q: "How does the Hyperdrive boost function?", a: "Collecting orbs fills your warp gauge. When ready, activating Hyperdrive gives you 2.5 seconds of invincibility, auto-clears obstacles, and grants 3x speed." },
+      { q: "Can I play Rabbit Hole: Hyperdive with sound muted?", a: "Yes! The synthesized Web Audio cues enhance the arcade rush, but visual cues provide full warning for all upcoming barriers and collectibles." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
