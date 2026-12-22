@@ -34,6 +34,7 @@ export const loaders: Record<string, ToolLoader> = {
     "sdr-wavelock": () => import("./sdr-wavelock/Component"),
     "swarm-triage": () => import("./swarm-triage/Component"),
     "rabbit-hole-hyperdive": () => import("./rabbit-hole-hyperdive/Component"),
+    "tokenizer-sieve-challenge": () => import("./tokenizer-sieve-challenge/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 

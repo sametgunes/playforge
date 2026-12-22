@@ -734,6 +734,37 @@ Climb down as deep as your nerves can take you, break the community depth record
       { q: "Can I play Rabbit Hole: Hyperdive with sound muted?", a: "Yes! The synthesized Web Audio cues enhance the arcade rush, but visual cues provide full warning for all upcoming barriers and collectibles." }
     ],
   },
+    {
+    slug: "tokenizer-sieve-challenge",
+    title: "Tokenizer Sieve",
+    description: "Slice and dice incoming token streams before the context window explodes!",
+    category: "Arcade",
+    tags: ["token-game","arcade","reflex-game"],
+    emoji: "✂️",
+    createdAt: "2026-12-22",
+    article: `## Welcome to Tokenizer Sieve
+
+Modern large language models process billions of tokens every second, but sometimes the context window gets bloated with garbage streams, system prompt leaks, and overpriced subscription requests. Tokenizer Sieve is a fast-paced arcade mini-game where your job is to slice incoming text chunks into clean sub-words before they overflow your active buffer.
+
+## How to play
+
+- Watch the incoming conveyor belt of raw token blocks streaming across your screen.
+- Click or tap on prohibited token patterns (like forbidden access requests or redundant context fragments) to purge them.
+- Keep your buffer health above zero while letting valid code tokens pass through safely.
+- Score bonus multipliers by executing lightning-fast streak combos!
+
+## Tips for High Scores
+
+- Stay focused on the right side of the stream where tokens cluster.
+- Avoid mis-clicking valid code snippets, or you'll suffer a harsh buffer penalty.
+- Use rhythm and quick finger sweeps to handle massive spikes in throughput.`,
+    faqs: [
+      { q: "What is a token?", a: "Tokens are chunks of text that language models use to process inputs and outputs, ranging from single characters to entire words." },
+      { q: "How do I score points?", a: "You score points by accurately purging unwanted tokens and letting valid tokens pass through your sieve." },
+      { q: "Is this tool free to play?", a: "Completely free, with no subscription limits or surprise API metering!" },
+      { q: "Can I play on mobile?", a: "Yes! Tokenizer Sieve is fully optimized for touch controls and mobile browsers." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
