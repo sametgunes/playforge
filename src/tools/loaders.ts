@@ -35,6 +35,7 @@ export const loaders: Record<string, ToolLoader> = {
     "swarm-triage": () => import("./swarm-triage/Component"),
     "rabbit-hole-hyperdive": () => import("./rabbit-hole-hyperdive/Component"),
     "tokenizer-sieve-challenge": () => import("./tokenizer-sieve-challenge/Component"),
+    "hypervisor-vm-triage": () => import("./hypervisor-vm-triage/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 

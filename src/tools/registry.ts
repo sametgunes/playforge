@@ -765,6 +765,39 @@ Modern large language models process billions of tokens every second, but someti
       { q: "Can I play on mobile?", a: "Yes! Tokenizer Sieve is fully optimized for touch controls and mobile browsers." }
     ],
   },
+    {
+    slug: "hypervisor-vm-triage",
+    title: "Hypervisor: VM Triage",
+    description: "Manage disposable VM sandboxes, capture clean snapshots, rollback zero-days, and purge infected nodes in real time.",
+    category: "Reflex",
+    tags: ["hypervisor","virtual-machine","cyber-defense","arcade-reflex"],
+    emoji: "🖥️",
+    createdAt: "2026-12-23",
+    article: `## The Edge of Containment
+
+In modern cloud architecture, ephemeral virtual machines and instant snapshots are the last line of defense against zero-day infiltration. **Hypervisor: VM Triage** places you in the command chair of a mission-critical virtualization kernel running four parallel runtime nodes. Your objective is absolute isolation: escort clean telemetry packets across the pipeline while neutralizing malicious payloads before they breach host memory.
+
+## How to Play
+
+- **Monitor the Sandboxes**: Four isolated VMs (Alpine, Debian, Arch, Darwin) process data from left to right.
+- **Neutralize Zero-Days**: Click or tap rogue red/magenta malware nodes directly to purge them before they hit the bridge.
+- **Capture Snapshots (Q)**: Tap **Snapshot** on healthy VMs to save a verified clean system state.
+- **Rollback Threats (W)**: If malware slips past your defenses, execute an instant **Rollback** to revert the target VM back to its snapshot.
+- **Dispose Sandbox (E)**: Overwhelmed? Trigger **Dispose** to incinerate the instance and destroy all contained threats, rebooting fresh after a brief rebuild latency.
+- **Select VMs**: Tap any lane or use number keys **1-4** to switch active hypervisor focus.
+
+## Pro Hypervisor Strategies
+
+- **Snapshot Early**: Establish clean baseline snapshots as soon as a VM completes its reboot or clears all active threads.
+- **Preserve Clean Flow**: Do not blindly click blue/cyan clean packets—triggering false alarms costs integrity score.
+- **Disposable Sacrifice**: When multiple stealth payloads cascade simultaneously, disposing the entire VM is far safer than letting multiple breaches shatter your Host Core Integrity.`,
+    faqs: [
+      { q: "What happens when Host Core Integrity hits 0%?", a: "The hypervisor kernel panics, causing a host-level system crash and ending the session. Your high score is recorded locally." },
+      { q: "Can I click malware directly without selecting the VM first?", a: "Yes! You can tap or click any red malware packet directly on the pipeline canvas for instant kinetic quarantine." },
+      { q: "What is the benefit of Rollback versus Dispose?", a: "Rollback immediately restores saved clean packets without taking the VM offline, whereas Dispose flushes the VM into a 3-second reboot downtime." },
+      { q: "Does game speed increase over time?", a: "Yes. Every 15 seconds, the hypervisor clock frequency ramps up, increasing packet velocity, density, and zero-day spawn probabilities." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
