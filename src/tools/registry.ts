@@ -798,6 +798,39 @@ In modern cloud architecture, ephemeral virtual machines and instant snapshots a
       { q: "Does game speed increase over time?", a: "Yes. Every 15 seconds, the hypervisor clock frequency ramps up, increasing packet velocity, density, and zero-day spawn probabilities." }
     ],
   },
+    {
+    slug: "graffiti-wall-scroller",
+    title: "Berlin Wall 1984 Tag Run",
+    description: "Sprint along the 3D Berlin Wall dodging border patrols while slapping up vintage 1984 graffiti tags!",
+    category: "Arcade",
+    tags: ["berlin wall","retro runner","arcade game","graffiti"],
+    emoji: "🎨",
+    createdAt: "2026-12-24",
+    article: `## Experience History Through Art and Reflexes
+
+Step back in time to 1984 and experience a thrilling arcade dash along the iconic Berlin Wall. In this fast-paced runner, you play as a rebellious street artist dodging patrols, vaulting obstacles, and throwing up vibrant graffiti tags to rack up high scores before time runs out.
+
+## How to play
+
+- **Move**: Use the Left/Right arrow keys or touch buttons to switch lanes.
+- **Jump**: Press Up or tap the jump control to clear concrete barriers and searchlights.
+- **Tag**: Hit the spacebar or tag button when prompted to spray vintage artwork and multiply your score.
+- **Survive**: Avoid getting caught by patrols while maintaining maximum speed across the shifting sector.
+
+## Pro Tips for High Scores
+
+- Master the rhythm of jumping early to avoid late-game speed increases.
+- Chain consecutive graffiti tags without missing to trigger bonus point multipliers.
+- Keep an eye on stamina and watch out for flashing warning lights on the horizon.
+
+Whether you are a retro gaming enthusiast or a history buff looking for an interactive twist, this mini-game brings 1984 urban history straight to your browser in a high-octane format.`,
+    faqs: [
+      { q: "Is this game free to play?", a: "Yes, it is 100% free, self-contained, and runs directly in your browser." },
+      { q: "Can I play on mobile devices?", a: "Absolutely! The game features fully responsive touch controls for mobile and tablet users." },
+      { q: "How do I score bonus points?", a: "Successfully complete graffiti tagging sequences and survive longer runs without hitting obstacles." },
+      { q: "Does it require any downloads?", a: "No downloads or plugins are needed. Just load the page and play instantly." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
