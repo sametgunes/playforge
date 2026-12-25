@@ -37,6 +37,7 @@ export const loaders: Record<string, ToolLoader> = {
     "tokenizer-sieve-challenge": () => import("./tokenizer-sieve-challenge/Component"),
     "hypervisor-vm-triage": () => import("./hypervisor-vm-triage/Component"),
     "graffiti-wall-scroller": () => import("./graffiti-wall-scroller/Component"),
+    "skyshield-vector-intercept": () => import("./skyshield-vector-intercept/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 

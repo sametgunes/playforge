@@ -831,6 +831,40 @@ Whether you are a retro gaming enthusiast or a history buff looking for an inter
       { q: "Does it require any downloads?", a: "No downloads or plugins are needed. Just load the page and play instantly." }
     ],
   },
+    {
+    slug: "skyshield-vector-intercept",
+    title: "SkyShield: Vector Intercept",
+    description: "Defend tactical airspace against hypersonic cruise threats with timed flak detonations and chain reactions.",
+    category: "Arcade",
+    tags: ["air-defense","missile-command","radar-game","arcade-reflex"],
+    emoji: "📡",
+    createdAt: "2026-12-25",
+    article: `## Defend the Sector Under Radar Cover
+
+SkyShield: Vector Intercept puts you at the helm of an automated vector-radar defense battery. High-velocity cruise threats and decoys have entered sovereign airspace, targeting three vital infrastructure domes along the southern perimeter. Your mission is simple: eliminate all inbounds before ground impact.
+
+Unlike conventional point-and-click shooters, your kinetic interceptors require lead time. Launching a countermeasure detonates an expanding flak field at your target coordinates. Any cruise missile caught inside the shockwave is vaporized, triggering secondary kinetic shrapnel that can ignite chain reactions across dense enemy waves.
+
+## How to Play
+
+- **Target & Fire:** Click or tap anywhere in the airspace to launch an interceptor battery toward that coordinate.
+- **Timed Detonation:** The flak burst detonates precisely when reaching the target mark, creating an expanding pulse ring for 1.2 seconds.
+- **Chain Explosions:** Missiles destroyed inside a shockwave explode into secondary blast radii, clearing surrounding threats.
+- **Protect the Domes:** Guard the 3 defense command domes at the bottom of the screen. If all 3 collapse, the perimeter is breached.
+- **Manage Ammo:** You hold a maximum battery of 8 interceptors that auto-recharge sequentially. Don't spam your salvo dry!
+
+## Interception Tips
+
+- **Lead Your Shots:** Hypersonic missiles move fast; aim ahead of their projected vector trajectories rather than directly at them.
+- **Harness Secondary Blasts:** Let clustered salvos converge slightly before detonating the lead missile to trigger multi-target wipeouts.
+- **Prioritize Threats:** Missiles tracking directly toward surviving bases must take priority over missiles drifting toward empty craters.`,
+    faqs: [
+      { q: "How does the chain reaction mechanic work?", a: "When an enemy missile is eliminated by an active flak radius, it generates its own mini-burst that can destroy neighboring missiles, creating powerful cascading combos." },
+      { q: "Can I play SkyShield on mobile devices?", a: "Yes! The game features full touch support. Simply tap on the radar scope where you wish your interceptor flak to detonate." },
+      { q: "How do interceptor recharges work?", a: "Your battery has 8 rounds. Fired rounds automatically replenish every 1.5 seconds as long as at least one defense dome remains operational." },
+      { q: "What happens when a base dome is destroyed?", a: "Losing a dome permanently reduces your sector health for that session. You lose when all three domes are annihilated." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
