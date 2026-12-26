@@ -865,6 +865,39 @@ Unlike conventional point-and-click shooters, your kinetic interceptors require 
       { q: "What happens when a base dome is destroyed?", a: "Losing a dome permanently reduces your sector health for that session. You lose when all three domes are annihilated." }
     ],
   },
+    {
+    slug: "eyeball-sync-firefox",
+    title: "Eyeball Sync: Happy Edition",
+    description: "Race dual data streams across parallel network pathways in this high-speed protocol matching reflex challenge.",
+    category: "Reflex",
+    tags: ["reflex","browser-game","network-speed"],
+    emoji: "👁️",
+    createdAt: "2026-12-26",
+    article: `## Master the Parallel Data Stream
+
+Welcome to Eyeball Sync: Happy Edition, a fast-paced reflex and coordination puzzle inspired by modern high-performance network protocols and parallel routing architectures. In this game, dual pathways attempt to resolve connection requests simultaneously. Your objective is to keep both channels synchronized by matching incoming data packets before latency spikes.
+
+As data speeds accelerate, maintaining optimal alignment requires intense focus and rapid split-second decisions. Whether you are aiming for a high score during a quick break or striving to beat your personal best reflex time, this browser-based challenge delivers instant arcade action with zero load times.
+
+## How to play
+
+- Watch the dual-channel lanes as data packets descend toward the endpoint.
+- Press the matching left and right control keys or tap the screen buttons when the packets align with the target zone.
+- Avoid mismatches to prevent packet drops and maintain your streak multiplier.
+- Survive as long as possible while the connection speed progressively ramps up.
+
+## Pro Tips for High Scores
+
+- Establish a rhythmic cadence with your fingers rather than reacting solely to individual visual cues.
+- Keep an eye slightly ahead of the immediate target zone to anticipate faster incoming bursts.
+- Take breaks when your eyes tire; maintaining focus is key to handling higher tiers of network velocity.`,
+    faqs: [
+      { q: "Is Eyeball Sync free to play?", a: "Yes! The game runs entirely inside your browser with no downloads or fees required." },
+      { q: "Can I play on my mobile phone?", a: "Absolutely. The interface features responsive touch controls optimized for smartphones and tablets." },
+      { q: "How do I increase my score multiplier?", a: "Successfully matching sequential packets without any misses builds up your combo streak and multiplies your score." },
+      { q: "Does this game require an internet connection once loaded?", a: "No, once the page is loaded, everything runs locally in your browser." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 

@@ -38,6 +38,7 @@ export const loaders: Record<string, ToolLoader> = {
     "hypervisor-vm-triage": () => import("./hypervisor-vm-triage/Component"),
     "graffiti-wall-scroller": () => import("./graffiti-wall-scroller/Component"),
     "skyshield-vector-intercept": () => import("./skyshield-vector-intercept/Component"),
+    "eyeball-sync-firefox": () => import("./eyeball-sync-firefox/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 
