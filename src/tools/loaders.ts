@@ -39,6 +39,7 @@ export const loaders: Record<string, ToolLoader> = {
     "graffiti-wall-scroller": () => import("./graffiti-wall-scroller/Component"),
     "skyshield-vector-intercept": () => import("./skyshield-vector-intercept/Component"),
     "eyeball-sync-firefox": () => import("./eyeball-sync-firefox/Component"),
+    "hash-hash-collision": () => import("./hash-hash-collision/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 
