@@ -40,6 +40,7 @@ export const loaders: Record<string, ToolLoader> = {
     "skyshield-vector-intercept": () => import("./skyshield-vector-intercept/Component"),
     "eyeball-sync-firefox": () => import("./eyeball-sync-firefox/Component"),
     "hash-hash-collision": () => import("./hash-hash-collision/Component"),
+    "starlink-terminal-hack": () => import("./starlink-terminal-hack/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 

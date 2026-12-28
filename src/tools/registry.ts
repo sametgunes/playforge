@@ -933,6 +933,41 @@ Whether you are a cybersecurity enthusiast or just love a good logic puzzle, Has
       { q: "How do I advance levels?", a: "Successfully match the target hash pattern before the countdown reaches zero to advance to the next challenge." }
     ],
   },
+    {
+    slug: "starlink-terminal-hack",
+    title: "Starlink Terminal Hack",
+    description: "Align laser relays and decode orbital packets before orbital decay locks you out!",
+    category: "Arcade",
+    tags: ["space","reflex","puzzle","retro"],
+    emoji: "🛰️",
+    createdAt: "2026-12-28",
+    article: `## Welcome to the Starlink Terminal Overide
+
+Step into the shoes of an orbital systems engineer tasked with maintaining a high-speed satellite constellation connection under extreme atmospheric turbulence. As solar flares and orbital drift threaten your data link, you must rapidly align laser relays, intercept routing packets, and maintain maximum bandwidth stability.
+
+This browser-based mini-game tests your hand-eye coordination, quick pattern recognition, and sustained focus. Whether you are taking a quick five-minute break from your code editor or challenging your friends for the highest throughput score, Starlink Terminal Hack delivers rapid-fire retro arcade fun directly to your browser.
+
+## How to play
+
+- Click or tap on incoming orbital data packets as they align with your terminal's reception window.
+- Avoid corrupted red noise packets that drain your system integrity.
+- Maintain your combo multiplier by successfully decoding items without missing.
+- Survive as long as possible before time or system health runs out!
+
+## Pro Tips for High Scores
+
+- Keep your eyes focused on the center of the terminal grid to anticipate incoming vectors.
+- Don't panic when packet speed increases; maintaining rhythm is more important than frantic clicking.
+- Use audio cues to react even faster when visual clutter builds up.
+
+Dive in now and push your processing bandwidth to the absolute limit!`,
+    faqs: [
+      { q: "Is this game free to play?", a: "Yes! It is completely free, runs directly in your browser, and requires no downloads or installations." },
+      { q: "Can I play on my mobile device?", a: "Absolutely. The game is fully responsive and optimized for both touchscreens and desktop mice." },
+      { q: "How is my score calculated?", a: "Score is based on successful packet captures multiplied by your current streak combo, minus penalties for missed or corrupted packets." },
+      { q: "Does it save my high score?", a: "Yes, your personal best score is safely stored in your browser's local storage so you can beat it anytime." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
