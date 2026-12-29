@@ -41,6 +41,7 @@ export const loaders: Record<string, ToolLoader> = {
     "eyeball-sync-firefox": () => import("./eyeball-sync-firefox/Component"),
     "hash-hash-collision": () => import("./hash-hash-collision/Component"),
     "starlink-terminal-hack": () => import("./starlink-terminal-hack/Component"),
+    "claymation-stop-motion-builder": () => import("./claymation-stop-motion-builder/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 

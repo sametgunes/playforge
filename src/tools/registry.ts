@@ -968,6 +968,39 @@ Dive in now and push your processing bandwidth to the absolute limit!`,
       { q: "Does it save my high score?", a: "Yes, your personal best score is safely stored in your browser's local storage so you can beat it anytime." }
     ],
   },
+    {
+    slug: "claymation-stop-motion-builder",
+    title: "Claymation Studio",
+    description: "Snap frames, morph clay blobs, and playback your own handmade 60fps browser stop-motion animation.",
+    category: "Generator",
+    tags: ["animation","threejs-style","stop-motion","creative-tool"],
+    emoji: "🎨",
+    createdAt: "2026-12-29",
+    article: `## Unleash Your Inner Animator with Claymation Studio
+
+Bring classic stop-motion craft into the digital browser age with Claymation Studio. Inspired by modern artistic rendering trends and classic hand-crafted claymation, this browser micro-tool lets you sculpt digital clay blobs, pose them across frames, and play back your creations instantly.
+
+Whether you are sketching out a looping creature animation, prototyping physics movements, or just having fun morphing colorful blobs, our intuitive timeline and onion-skinning helper make frame-by-frame animation seamless and delightful.
+
+## How to Use It
+
+- **Sculpting**: Click or drag on the canvas to place and shape colorful clay blobs in your workspace.
+- **Capture Frame**: Once your scene is ready, click 'Capture Frame' to record it into your animation timeline.
+- **Adjust FPS**: Use the speed controls to test your animation at 2, 6, or 12 frames per second.
+- **Onion Skin**: Enable onion skin view to see a faded preview of your previous frame for smooth motion continuity.
+
+## Tips for Great Animations
+
+- Make subtle adjustments between frames rather than large jumps for smoother motion.
+- Mix and match clay colors to create dynamic character transformations.
+- Use the clear button to wipe your slate clean when starting a brand new sequence.`,
+    faqs: [
+      { q: "Can I save my animations?", a: "Animations are stored in your active session. You can preview, loop, and step through every frame instantly." },
+      { q: "How do I remove a bad frame?", a: "You can clear the entire sequence or use the frame slider to review and overwrite specific frames." },
+      { q: "Is this tool mobile-friendly?", a: "Yes! You can use touch gestures to paint and sculpt clay directly on phones and tablets." },
+      { q: "What is onion skinning?", a: "Onion skinning displays a translucent ghost image of the previous frame so you can align your next movement perfectly." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
