@@ -1001,6 +1001,38 @@ Whether you are sketching out a looping creature animation, prototyping physics 
       { q: "What is onion skinning?", a: "Onion skinning displays a translucent ghost image of the previous frame so you can align your next movement perfectly." }
     ],
   },
+    {
+    slug: "ligature-liar-detector",
+    title: "Ligature Liar Detector",
+    description: "Spot the hidden trap words rigged with sneaky text ligatures before your terminal overflows!",
+    category: "Arcade",
+    tags: ["typography","reflex","security","puzzle"],
+    emoji: "🔤",
+    createdAt: "2026-12-30",
+    article: `## Unmask the Deceptive Typography
+
+Welcome to the ultimate test of optical precision and security vigilance. In the modern web landscape, text ligatures can sometimes hide unexpected surprises or malicious visual tricks. Ligature Liar Detector challenges you to scan streams of fast-moving code and terminal logs, instantly spotting strings that utilize deceptive font ligatures before they compromise your system.
+
+## How to Play
+
+- Watch the scrolling terminal lines filled with technical terms, code snippets, and system logs.
+- Identify words that contain hidden or abnormal character combinations and ligatures.
+- Click or tap the rogue words instantly to purge them from the buffer.
+- Avoid false positives! Clicking standard text will drain your stability meter.
+- Survive as many waves as possible and climb the global score ranks.
+
+## Pro Tips for High Scores
+
+- Train your peripheral vision to detect irregular spacing shifts caused by font rendering.
+- Keep an eye on the stability gauge at the top; panic clicking leads to rapid failure.
+- As the speed increases in later waves, prioritize high-value targets with complex symbols.`,
+    faqs: [
+      { q: "What is a text ligature?", a: "A ligature happens when two or more letters are joined into a single glyph, sometimes altering how text is visually parsed." },
+      { q: "How do I know a word is rigged?", a: "Rigged words exhibit subtle visual distortion, unusual spacing, or conflicting character sets within the terminal feed." },
+      { q: "Is this game mobile-friendly?", a: "Yes! You can tap rogue words directly on your smartphone or tablet touchscreen." },
+      { q: "Does this require any downloads?", a: "No downloads or external dependencies are needed. Everything runs directly inside your web browser." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 

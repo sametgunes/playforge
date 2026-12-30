@@ -42,6 +42,7 @@ export const loaders: Record<string, ToolLoader> = {
     "hash-hash-collision": () => import("./hash-hash-collision/Component"),
     "starlink-terminal-hack": () => import("./starlink-terminal-hack/Component"),
     "claymation-stop-motion-builder": () => import("./claymation-stop-motion-builder/Component"),
+    "ligature-liar-detector": () => import("./ligature-liar-detector/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 
