@@ -1033,6 +1033,39 @@ Welcome to the ultimate test of optical precision and security vigilance. In the
       { q: "Does this require any downloads?", a: "No downloads or external dependencies are needed. Everything runs directly inside your web browser." }
     ],
   },
+    {
+    slug: "picgrep-sift-challenge",
+    title: "Picgrep Sift Challenge",
+    description: "Fast-paced visual OCR & pattern extraction game inspired by modern CLI media grep utilities.",
+    category: "Arcade",
+    tags: ["visual-ocr","cli-grep","reflex-arcade","pattern-matching"],
+    emoji: "🔍",
+    createdAt: "2026-12-31",
+    article: `## Master Visual Grep in the Picgrep Sift Challenge
+
+Welcome to the Picgrep Sift Challenge, a fast-paced arcade mini-game inspired by modern media grep utilities and high-speed visual data analysis. In an era where automated bots flood networks with AI-generated images and spam, elite analysts must quickly scan incoming visual feeds to extract target tokens, clear out anomalies, and preserve network integrity.
+
+Designed for quick reflex testing and sharp visual pattern recognition, this game challenges you to sift through streams of pixel art icons, match specific cryptographic patterns, and avoid corrupted data blocks before your timer runs out.
+
+## How to Play
+
+- **Analyze the Prompt:** Look at the target criteria displayed at the top of your screen for each wave.
+- **Scan the Grid:** Review the incoming visual data nodes quickly.
+- **Filter & Sift:** Click on the matching nodes that satisfy the prompt while ignoring noise and corrupted signals.
+- **Rack Up Streaks:** Maintain high accuracy to build score multipliers and trigger bonus time.
+
+## Pro Tips for High Scores
+
+- **Don't Rush Blindly:** Hitting corrupted penalty nodes resets your combo multiplier immediately.
+- **Pattern Chunking:** Scan corners and center rapidly rather than tracking single items.
+- **Stay Calm Under Pressure:** The speed increases with every successful wave, so deep breaths help maintain precision.`,
+    faqs: [
+      { q: "What is Picgrep Sift Challenge?", a: "It's an interactive reflex arcade game inspired by CLI media grep tools and rapid visual data filtration." },
+      { q: "How do I score points?", a: "Points are awarded for correctly identifying matching visual nodes based on the wave prompt while avoiding penalties." },
+      { q: "Can I play on mobile devices?", a: "Yes! The game fully supports touch interactions on smartphones and tablets." },
+      { q: "Is there any installation required?", a: "None at all. It runs entirely inside your modern web browser as a self-contained React component." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
