@@ -1066,6 +1066,39 @@ Designed for quick reflex testing and sharp visual pattern recognition, this gam
       { q: "Is there any installation required?", a: "None at all. It runs entirely inside your modern web browser as a self-contained React component." }
     ],
   },
+    {
+    slug: "toywire-trojan-intercept",
+    title: "Toywire: Trojan Intercept",
+    description: "Sniff out covert outbound cellular packets from compromised smart toys before secret data leaks.",
+    category: "Arcade",
+    tags: ["firewall","cybersecurity","retro-arcade","rhythm"],
+    emoji: "🧸",
+    createdAt: "2027-01-01",
+    article: `## Rogue Telemetry on the Airwaves
+
+Cheap smart gadgets and counterfeit toys frequently hide covert firmware routines engineered to phone home, quietly transmitting location telemetry, audio recordings, or SMS relays without user consent. In **Toywire: Trojan Intercept**, you step into the role of a hardware security researcher armed with a Software-Defined Radio (SDR) firewall.
+
+Your task is to monitor four active frequency bands and neutralize covert exfiltration packets before they hit the uplink tower, while allowing benign sync heartbeats to pass unhindered.
+
+## How to Play
+
+- **Inspect Incoming Data**: Packets traverse down four frequency lanes (433MHz, 868MHz, 915MHz, and 2.4GHz).
+- **Identify Payloads**: Red Trojan packets carry covert exfiltration payloads and must be zapped. Cyan Heartbeat packets are authentic operational telemetry and must reach the gateway untouched.
+- **Fire the Interceptor**: Press keys **A, S, D, F** or **1, 2, 3, 4** (or tap the corresponding bottom triggers on mobile) when a Trojan packet crosses into the trigger zone.
+- **Survive the Surge**: Letting Trojan packets leak raises the Compromise Meter. Intercepting a benign packet damages firewall integrity. Prevent the breach meter from reaching 100%!
+
+## Pro Analyst Tips
+
+- **Target the Danger Zone**: Zapping packets directly inside the glowing target reticle yields Critical Overclock combos and bonus score multipliers.
+- **Watch for Burst Clusters**: As security difficulty ramps up, micro-controllers dump exfiltration bursts across adjacent frequencies in tight cascades.
+- **Patience Beats Mashing**: Blindly spamming all lanes guarantees you will vaporize benign packets, rapidly burning through your firewall credits.`,
+    faqs: [
+      { q: "What happens if I zap a cyan packet?", a: "Cyan packets represent benign device heartbeats. Zapping them penalizes your score, breaks your current combo streak, and destabilizes system stability." },
+      { q: "Can I play on touchscreen devices?", a: "Yes! The bottom trigger buttons in each lane are fully touch-enabled with responsive multi-touch support." },
+      { q: "How does the combo multiplier work?", a: "Every consecutive correct Trojan packet intercepted without errors builds your combo meter up to 4x, drastically increasing high scores." },
+      { q: "Does audio need headphones?", a: "The built-in Web Audio synthesizer produces custom retro RF sound effects and zap pulses, but the game is fully playable muted." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 
