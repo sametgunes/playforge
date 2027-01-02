@@ -1099,6 +1099,37 @@ Your task is to monitor four active frequency bands and neutralize covert exfilt
       { q: "Does audio need headphones?", a: "The built-in Web Audio synthesizer produces custom retro RF sound effects and zap pulses, but the game is fully playable muted." }
     ],
   },
+    {
+    slug: "radar-ping-intercept",
+    title: "Radar Pulse Intercept",
+    description: "Tune your high-gain home radar beam to ping, identify, and lock onto stealth targets before overload.",
+    category: "Reflex",
+    tags: ["radar","intercept","reflex-game","arcade-scan"],
+    emoji: "📡",
+    createdAt: "2027-01-02",
+    article: `## Master the Kilowatt Sweep
+
+Inspired by DIY high-power phase-array builds, Radar Pulse Intercept places you behind the phosphor screen of an experimental sweeping array. Hostile stealth probes, erratic drones, and micro-targets streak through your sector. Your job is to align the emission sweep angle, modulate signal pulses, and lock onto targets before energy spikes blow out your capacitor banks.
+
+## How to Play
+
+- Sweep Control: Move your mouse or drag on mobile across the circular PPI display to aim your scanning beam.
+- Pulse Ping: Tap Space or click the active scan button to unleash a high-frequency microwave burst.
+- Echo Target Lock: Ghost bogeys illuminate briefly upon beam contact. Ping them while centered in your sweep cone to lock and neutralize them.
+- Heat & Overload: Firing indiscriminately builds magnetron thermal load. Keep heat below 100% or your transmitter will enter emergency cooling for 3 critical seconds.
+
+## Pro Radar Operator Tips
+
+- Watch the Doppler rings: Inner concentric rings indicate high-speed closing vectors that deal heavy breach damage.
+- Combo Sweeps: Catching multiple targets in a single focused pulse multiplies your score and instantly cools the transmitter by 15%.
+- Predictive Lead: High-speed bogeys curve dynamically; lead your cone slightly ahead of their trailing vector echo for clean center hits.`,
+    faqs: [
+      { q: "What controls the radar beam angle?", a: "Move your mouse or slide your finger across the radar display; the antenna sweep tracks your cursor position instantly." },
+      { q: "How does target neutralization work?", a: "Targets reveal themselves in the ambient sweep. Tap Space or click Ping when they are inside your emitter's highlighted sweep cone to destroy them." },
+      { q: "What happens when the capacitor overheats?", a: "Overheating triggers a 3-second lockout lock where pinging is disabled while targets continue advancing toward your array perimeter." },
+      { q: "Can I play Radar Pulse Intercept on mobile?", a: "Yes, full touch support is built in. Drag to orient the beam and tap the big Ping button with your other thumb." }
+    ],
+  },
   // @@REGISTRY_INSERT@@  (the daily generator appends new tools above this line)
 ];
 

@@ -45,6 +45,7 @@ export const loaders: Record<string, ToolLoader> = {
     "ligature-liar-detector": () => import("./ligature-liar-detector/Component"),
     "picgrep-sift-challenge": () => import("./picgrep-sift-challenge/Component"),
     "toywire-trojan-intercept": () => import("./toywire-trojan-intercept/Component"),
+    "radar-ping-intercept": () => import("./radar-ping-intercept/Component"),
   // @@LOADER_INSERT@@ (the daily generator appends new loaders above this line)
 };
 
